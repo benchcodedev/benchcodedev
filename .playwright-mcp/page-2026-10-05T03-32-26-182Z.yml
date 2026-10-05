@@ -1,0 +1,636 @@
+- generic [active] [ref=e1]:
+  - progressbar "Page scroll progress"
+  - status "Loading BenchCode Dev" [ref=e2]:
+    - generic [ref=e3]: BenchCode Dev
+  - navigation "Main navigation" [ref=e10]:
+    - generic [ref=e11]:
+      - link "BenchCode Dev Home" [ref=e12] [cursor=pointer]:
+        - /url: "#hero"
+        - generic [ref=e17]:
+          - text: BenchCode
+          - generic [ref=e18]: DEV
+      - generic [ref=e19]:
+        - button "Toggle dark mode" [ref=e20] [cursor=pointer]
+        - button "Toggle mobile menu" [ref=e23] [cursor=pointer]
+  - region "Hero section" [ref=e27]:
+    - generic [ref=e32]:
+      - generic [ref=e33]:
+        - generic [ref=e34]: 🚀 Trusted IT Partner for Businesses
+        - heading "Empowering Businesses Through Technology" [level=1] [ref=e36]
+        - paragraph [ref=e37]: BenchCode Dev helps businesses accelerate digital transformation through modern websites, mobile applications, cloud solutions, business automation, UI/UX design, and IT consulting.
+        - generic [ref=e38]:
+          - link "🚀 Start Your Project" [ref=e39] [cursor=pointer]:
+            - /url: "#contact"
+            - generic [ref=e40]: 🚀
+            - text: Start Your Project
+          - link "View Portfolio →" [ref=e41] [cursor=pointer]:
+            - /url: "#portfolio"
+        - generic [ref=e42]:
+          - generic [ref=e43]:
+            - generic [ref=e44]: 2+
+            - generic [ref=e45]: Projects Completed
+          - generic [ref=e46]:
+            - generic [ref=e47]: 2+
+            - generic [ref=e48]: Happy Clients
+          - generic [ref=e49]:
+            - generic [ref=e50]: 0+
+            - generic [ref=e51]: Years Experience
+          - generic [ref=e52]:
+            - generic [ref=e53]: 24/7
+            - generic [ref=e54]: Support
+      - generic [ref=e57]:
+        - generic [ref=e58]: benchcode-project.dev
+        - generic [ref=e64]:
+          - generic [ref=e67]:
+            - generic [ref=e68]:
+              - generic [ref=e69]: "128"
+              - generic [ref=e70]: Commits
+            - generic [ref=e71]:
+              - generic [ref=e72]: 98%
+              - generic [ref=e73]: Uptime
+            - generic [ref=e74]:
+              - generic [ref=e75]: 2.1s
+              - generic [ref=e76]: Load Time
+          - generic [ref=e77]:
+            - generic [ref=e78]:
+              - generic [ref=e79]: "1"
+              - generic [ref=e80]: "const buildApp = async () => {"
+            - generic [ref=e81]:
+              - generic [ref=e82]: "2"
+              - generic [ref=e83]: await deploy('production');
+            - generic [ref=e84]:
+              - generic [ref=e85]: "3"
+              - generic [ref=e86]: console.log('✅ Done!');
+            - generic [ref=e87]:
+              - generic [ref=e88]: "4"
+              - generic [ref=e89]: "};"
+  - region [ref=e90]:
+    - generic [ref=e92]:
+      - generic [ref=e95]:
+        - generic [ref=e96]:
+          - generic [ref=e97]:
+            - generic [ref=e98]: 🌐
+            - generic [ref=e99]:
+              - generic [ref=e100]: Web Development
+              - generic [ref=e101]: React • Next.js • Laravel
+          - generic [ref=e102]:
+            - generic [ref=e103]: 📱
+            - generic [ref=e104]:
+              - generic [ref=e105]: Mobile Apps
+              - generic [ref=e106]: Android • iOS • Cross-Platform
+        - generic [ref=e107]:
+          - generic [ref=e108]:
+            - generic [ref=e109]: ☁️
+            - generic [ref=e110]:
+              - generic [ref=e111]: Cloud Solutions
+              - generic [ref=e112]: AWS • GCP • Docker
+          - generic [ref=e113]:
+            - generic [ref=e114]: 🤖
+            - generic [ref=e115]:
+              - generic [ref=e116]: AI Automation
+              - generic [ref=e117]: ML • APIs • Integrations
+        - generic [ref=e118]:
+          - generic [ref=e119]:
+            - generic [ref=e120]: 🎨
+            - generic [ref=e121]:
+              - generic [ref=e122]: UI/UX Design
+              - generic [ref=e123]: Figma • Wireframe • Prototype
+          - generic [ref=e124]:
+            - generic [ref=e125]: 🔒
+            - generic [ref=e126]:
+              - generic [ref=e127]: Security First
+              - generic [ref=e128]: SSL • Firewall • Backup
+      - generic [ref=e129]:
+        - generic [ref=e130]: About BenchCode Dev
+        - heading "Technology Partner for Growing Businesses" [level=2] [ref=e132]
+        - paragraph [ref=e133]: We focus on helping startups, SMEs, and enterprises build scalable digital products with modern technology. From idea to deployment — BenchCode Dev is your trusted partner every step of the way.
+        - paragraph [ref=e134]: Our team of experienced engineers, designers, and consultants work together to deliver high-quality solutions that meet your business goals. We don't just build software — we build partnerships that last.
+        - generic [ref=e135]:
+          - generic [ref=e136]:
+            - generic [ref=e137]: 0+
+            - generic [ref=e138]: Projects Completed
+          - generic [ref=e139]:
+            - generic [ref=e140]: 0+
+            - generic [ref=e141]: Happy Clients
+          - generic [ref=e142]:
+            - generic [ref=e143]: 0+
+            - generic [ref=e144]: Years Experience
+          - generic [ref=e145]:
+            - generic [ref=e146]: 24/7
+            - generic [ref=e147]: Support Availability
+  - region [ref=e148]:
+    - generic [ref=e149]:
+      - generic [ref=e150]:
+        - generic [ref=e151]: Our Services
+        - heading "Everything You Need to Scale Digitally" [level=2] [ref=e153]
+        - paragraph [ref=e154]: From concept to launch, we provide end-to-end digital solutions tailored to your business needs.
+      - generic [ref=e155]:
+        - article [ref=e156]:
+          - generic [ref=e157]: 🌐
+          - heading "Website Development" [level=3] [ref=e158]
+          - paragraph [ref=e159]: Professional websites designed to convert visitors into customers. From company profiles to complex web applications.
+          - generic [ref=e160]:
+            - generic [ref=e161]: Company Profile
+            - generic [ref=e162]: Corporate Website
+            - generic [ref=e163]: Landing Page
+            - generic [ref=e164]: E-Commerce
+            - generic [ref=e165]: Web App
+        - article [ref=e166]:
+          - generic [ref=e167]: 📱
+          - heading "Mobile App Development" [level=3] [ref=e168]
+          - paragraph [ref=e169]: Native and cross-platform mobile applications that deliver exceptional user experiences on any device.
+          - generic [ref=e170]:
+            - generic [ref=e171]: Android
+            - generic [ref=e172]: iOS
+            - generic [ref=e173]: Cross Platform
+            - generic [ref=e174]: React Native
+        - article [ref=e175]:
+          - generic [ref=e176]: 🎨
+          - heading "UI/UX Design" [level=3] [ref=e177]
+          - paragraph [ref=e178]: User-centered design that combines aesthetics with functionality. We create interfaces users love to interact with.
+          - generic [ref=e179]:
+            - generic [ref=e180]: Wireframe
+            - generic [ref=e181]: Prototype
+            - generic [ref=e182]: User Research
+            - generic [ref=e183]: Design System
+        - article [ref=e184]:
+          - generic [ref=e185]: 💡
+          - heading "IT Consulting" [level=3] [ref=e186]
+          - paragraph [ref=e187]: Strategic technology advisory to help your business make smarter decisions and plan for sustainable growth.
+          - generic [ref=e188]:
+            - generic [ref=e189]: Digital Transformation
+            - generic [ref=e190]: System Planning
+            - generic [ref=e191]: Architecture
+        - article [ref=e192]:
+          - generic [ref=e193]: ☁️
+          - heading "Cloud & API Integration" [level=3] [ref=e194]
+          - paragraph [ref=e195]: Seamlessly connect your systems with modern cloud infrastructure and third-party API integrations.
+          - generic [ref=e196]:
+            - generic [ref=e197]: AWS
+            - generic [ref=e198]: Google Cloud
+            - generic [ref=e199]: API Integration
+            - generic [ref=e200]: Docker
+        - article [ref=e201]:
+          - generic [ref=e202]: ⚙️
+          - heading "Automation Solutions" [level=3] [ref=e203]
+          - paragraph [ref=e204]: Streamline your workflows and eliminate repetitive tasks with intelligent automation and AI-powered tools.
+          - generic [ref=e205]:
+            - generic [ref=e206]: AI Integration
+            - generic [ref=e207]: Process Automation
+            - generic [ref=e208]: ERP
+            - generic [ref=e209]: CRM
+  - region [ref=e210]:
+    - generic [ref=e211]:
+      - generic [ref=e212]:
+        - generic [ref=e213]: Why BenchCode Dev
+        - heading "Built Different, Built Better" [level=2] [ref=e215]
+        - paragraph [ref=e216]: We combine technical expertise with business understanding to deliver results that matter.
+      - generic [ref=e217]:
+        - generic [ref=e218]:
+          - generic [ref=e219]: 👨‍💻
+          - heading "Experienced Team" [level=3] [ref=e220]
+          - paragraph [ref=e221]: Seasoned developers, designers, and consultants with proven track records across industries.
+        - generic [ref=e222]:
+          - generic [ref=e223]: 📐
+          - heading "Scalable Architecture" [level=3] [ref=e224]
+          - paragraph [ref=e225]: Built to grow with your business. Our solutions handle today's needs and tomorrow's demands.
+        - generic [ref=e226]:
+          - generic [ref=e227]: ✨
+          - heading "Clean Code" [level=3] [ref=e228]
+          - paragraph [ref=e229]: Maintainable, well-documented code following industry best practices and modern standards.
+        - generic [ref=e230]:
+          - generic [ref=e231]: 🔒
+          - heading "Security First" [level=3] [ref=e232]
+          - paragraph [ref=e233]: Every project is built with security at its core — protecting your data and your users.
+        - generic [ref=e234]:
+          - generic [ref=e235]: ⚡
+          - heading "Modern Tech Stack" [level=3] [ref=e236]
+          - paragraph [ref=e237]: Always using the latest, proven technologies to ensure your product stays relevant and competitive.
+        - generic [ref=e238]:
+          - generic [ref=e239]: 🚀
+          - heading "Fast Delivery" [level=3] [ref=e240]
+          - paragraph [ref=e241]: Agile development methodology ensures on-time delivery without compromising on quality.
+        - generic [ref=e242]:
+          - generic [ref=e243]: 📱
+          - heading "Responsive Design" [level=3] [ref=e244]
+          - paragraph [ref=e245]: Every pixel-perfect design works flawlessly across all devices and screen sizes.
+        - generic [ref=e246]:
+          - generic [ref=e247]: 🔍
+          - heading "SEO Friendly" [level=3] [ref=e248]
+          - paragraph [ref=e249]: Optimized for search engines from day one — helping your business get found online.
+        - generic [ref=e250]:
+          - generic [ref=e251]: 🤝
+          - heading "Long-term Support" [level=3] [ref=e252]
+          - paragraph [ref=e253]: We're your long-term partner — providing maintenance, updates, and ongoing support.
+  - region [ref=e254]:
+    - generic [ref=e255]:
+      - generic [ref=e256]:
+        - generic [ref=e257]: How We Work
+        - heading "Our Development Process" [level=2] [ref=e259]
+        - paragraph [ref=e260]: A proven, systematic approach that ensures quality delivery from day one.
+      - generic [ref=e261]:
+        - generic [ref=e263]:
+          - generic [ref=e264]: "01"
+          - generic [ref=e266]:
+            - heading "🔍 Discovery" [level=3] [ref=e267]:
+              - generic [ref=e268]: 🔍
+              - text: Discovery
+            - paragraph [ref=e269]: We dive deep into your business goals, target audience, competitors, and requirements. This phase sets the foundation for everything that follows.
+        - generic [ref=e270]:
+          - generic [ref=e271]: "02"
+          - generic [ref=e273]:
+            - heading "📋 Planning" [level=3] [ref=e274]:
+              - generic [ref=e275]: 📋
+              - text: Planning
+            - paragraph [ref=e276]: Detailed project roadmap, technology selection, architecture planning, timeline definition, and resource allocation. No surprises.
+        - generic [ref=e277]:
+          - generic [ref=e278]: "03"
+          - generic [ref=e280]:
+            - heading "🎨 UI/UX Design" [level=3] [ref=e281]:
+              - generic [ref=e282]: 🎨
+              - text: UI/UX Design
+            - paragraph [ref=e283]: Wireframes, prototypes, and high-fidelity designs crafted with your brand identity. We iterate until you love it.
+        - generic [ref=e284]:
+          - generic [ref=e285]: "04"
+          - generic [ref=e287]:
+            - heading "⚡ Development" [level=3] [ref=e288]:
+              - generic [ref=e289]: ⚡
+              - text: Development
+            - paragraph [ref=e290]: Clean, scalable code built with modern frameworks. Regular sprint reviews keep you informed and in control throughout.
+        - generic [ref=e291]:
+          - generic [ref=e292]: "05"
+          - generic [ref=e294]:
+            - heading "🧪 Testing" [level=3] [ref=e295]:
+              - generic [ref=e296]: 🧪
+              - text: Testing
+            - paragraph [ref=e297]: Comprehensive QA testing including functionality, performance, security, and cross-browser/device compatibility.
+        - generic [ref=e298]:
+          - generic [ref=e299]: "06"
+          - generic [ref=e301]:
+            - heading "🚀 Deployment" [level=3] [ref=e302]:
+              - generic [ref=e303]: 🚀
+              - text: Deployment
+            - paragraph [ref=e304]: Smooth, zero-downtime deployment to production with full monitoring setup and performance optimization.
+        - generic [ref=e305]:
+          - generic [ref=e306]: "07"
+          - generic [ref=e308]:
+            - heading "🔧 Maintenance" [level=3] [ref=e309]:
+              - generic [ref=e310]: 🔧
+              - text: Maintenance
+            - paragraph [ref=e311]: Ongoing support, security updates, performance monitoring, and feature enhancements to keep your product at its best.
+  - region [ref=e312]:
+    - generic [ref=e313]:
+      - generic [ref=e314]:
+        - generic [ref=e315]: Our Stack
+        - heading "Modern Technology Stack" [level=2] [ref=e317]
+        - paragraph [ref=e318]: We work with industry-leading technologies to build future-proof solutions.
+      - generic [ref=e319]:
+        - generic [ref=e320]:
+          - generic [ref=e321]: Frontend
+          - generic [ref=e322]:
+            - generic [ref=e323]:
+              - img "Vue.js" [ref=e324]
+              - text: Vue.js
+            - generic [ref=e325]:
+              - img "React.js" [ref=e326]
+              - text: React.js
+            - generic [ref=e327]:
+              - img "Next.js" [ref=e328]
+              - text: Next.js
+            - generic [ref=e329]:
+              - img "CSS" [ref=e330]
+              - text: CSS
+            - generic [ref=e331]:
+              - img "HTML5" [ref=e332]
+              - text: HTML5
+            - generic [ref=e333]:
+              - img "Tailwind" [ref=e334]
+              - text: Tailwind
+            - generic [ref=e335]:
+              - img "Bootstrap" [ref=e336]
+              - text: Bootstrap
+        - generic [ref=e337]:
+          - generic [ref=e338]: Backend
+          - generic [ref=e339]:
+            - generic [ref=e340]:
+              - img "Laravel" [ref=e341]
+              - text: Laravel
+            - generic [ref=e342]:
+              - img "PHP" [ref=e343]
+              - text: PHP
+            - generic [ref=e344]:
+              - img "Node.js" [ref=e345]
+              - text: Node.js
+            - generic [ref=e346]:
+              - img "Python" [ref=e347]
+              - text: Python
+            - generic [ref=e348]:
+              - img "Java" [ref=e349]
+              - text: Java
+        - generic [ref=e350]:
+          - generic [ref=e351]: Database
+          - generic [ref=e352]:
+            - generic [ref=e353]:
+              - img "MySQL" [ref=e354]
+              - text: MySQL
+            - generic [ref=e355]:
+              - img "PostgreSQL" [ref=e356]
+              - text: PostgreSQL
+            - generic [ref=e357]:
+              - img "MongoDB" [ref=e358]
+              - text: MongoDB
+        - generic [ref=e359]:
+          - generic [ref=e360]: Cloud & DevOps
+          - generic [ref=e361]:
+            - generic [ref=e362]:
+              - img "AWS" [ref=e363]
+              - text: AWS
+            - generic [ref=e364]:
+              - img "Google Cloud" [ref=e365]
+              - text: Google Cloud
+            - generic [ref=e366]:
+              - img "Cloudflare" [ref=e367]
+              - text: Cloudflare
+            - generic [ref=e368]:
+              - img "Docker" [ref=e369]
+              - text: Docker
+        - generic [ref=e370]:
+          - generic [ref=e371]: Tools
+          - generic [ref=e372]:
+            - generic [ref=e373]:
+              - img "GitHub" [ref=e374]
+              - text: GitHub
+            - generic [ref=e375]:
+              - img "Figma" [ref=e376]
+              - text: Figma
+            - generic [ref=e377]:
+              - img "Postman" [ref=e378]
+              - text: Postman
+            - generic [ref=e379]:
+              - img "VS Code" [ref=e380]
+              - text: VS Code
+  - region [ref=e381]:
+    - generic [ref=e382]:
+      - generic [ref=e383]:
+        - generic [ref=e384]: Our Work
+        - heading "Featured Portfolio" [level=2] [ref=e386]
+        - paragraph [ref=e387]: A selection of projects we've delivered for clients across various industries.
+      - tablist "Portfolio filters" [ref=e388]:
+        - tab "All Projects" [selected] [ref=e389] [cursor=pointer]
+        - tab "Corporate" [ref=e390] [cursor=pointer]
+        - tab "Web App" [ref=e391] [cursor=pointer]
+        - tab "Mobile" [ref=e392] [cursor=pointer]
+        - tab "E-Commerce" [ref=e393] [cursor=pointer]
+      - generic [ref=e394]:
+        - article [ref=e395]:
+          - generic [ref=e396]:
+            - img "Bumigas Indonesia - Clean Energy CNG Supplier Website (bumigas.id)" [ref=e397]
+            - generic [ref=e399]:
+              - generic [ref=e400]: Bumigas Indonesia
+              - generic [ref=e401]:
+                - generic [ref=e402]: HTML/CSS
+                - generic [ref=e403]: JavaScript
+                - generic [ref=e404]: PHP
+              - link "View Live Site ↗" [ref=e406] [cursor=pointer]:
+                - /url: https://bumigas.id/
+          - generic [ref=e407]:
+            - generic [ref=e408]: Corporate • Energy
+            - heading "Bumigas Indonesia" [level=3] [ref=e409]
+            - paragraph [ref=e410]: Corporate website for a leading CNG energy provider in Indonesia with industrial-grade design and performance.
+            - link "bumigas.id ↗" [ref=e412] [cursor=pointer]:
+              - /url: https://bumigas.id/
+        - article [ref=e413]:
+          - generic [ref=e414]:
+            - img "PT Surya Karya Energi - Integrated EPC Power Solutions (suryakaryaenergi.com)" [ref=e415]
+            - generic [ref=e417]:
+              - generic [ref=e418]: Surya Karya Energi
+              - generic [ref=e419]:
+                - generic [ref=e420]: Frontend & Backend CMS
+                - generic [ref=e421]: Next.js
+                - generic [ref=e422]: Tailwind
+              - link "View Live Site ↗" [ref=e424] [cursor=pointer]:
+                - /url: https://suryakaryaenergi.com/
+          - generic [ref=e425]:
+            - generic [ref=e426]: Corporate • EPC & Energy
+            - heading "Surya Karya Energi" [level=3] [ref=e427]
+            - paragraph [ref=e428]: Complete Frontend website and custom Backend CMS for an integrated PLTD, PLTMG, and PLTS industrial energy contractor.
+            - link "suryakaryaenergi.com ↗" [ref=e430] [cursor=pointer]:
+              - /url: https://suryakaryaenergi.com/
+        - article [ref=e431]:
+          - generic [ref=e432]:
+            - img "Diamond Clean - Solusi Kebersihan HOREKA & Supplier Sabun 5L (diamondclean.id)" [ref=e433]
+            - generic [ref=e435]:
+              - generic [ref=e436]: Diamond Clean
+              - generic [ref=e437]:
+                - generic [ref=e438]: HTML5 / CSS3
+                - generic [ref=e439]: JavaScript
+                - generic [ref=e440]: B2B Catalog
+                - generic [ref=e441]: SEO Optimized
+              - link "View Live Site ↗" [ref=e443] [cursor=pointer]:
+                - /url: https://diamondclean.id/
+          - generic [ref=e444]:
+            - generic [ref=e445]: Corporate • Chemical & HOREKA B2B
+            - heading "Diamond Clean" [level=3] [ref=e446]
+            - paragraph [ref=e447]: Official supplier website & B2B product catalogue for commercial cleaning chemicals and 5L concentrates catering to Hotel, Resto, Laundry, and Car Wash sectors.
+            - link "diamondclean.id ↗" [ref=e449] [cursor=pointer]:
+              - /url: https://diamondclean.id/
+        - article [ref=e450]:
+          - generic [ref=e451]:
+            - img "Booking Management System - KosMate SaaS Management" [ref=e452]
+            - generic [ref=e454]:
+              - generic [ref=e455]: Booking Management System
+              - generic [ref=e456]:
+                - generic [ref=e457]: Next.js
+                - generic [ref=e458]: React
+                - generic [ref=e459]: Tailwind
+                - generic [ref=e460]: SaaS
+              - link "View Live Demo ↗" [ref=e462] [cursor=pointer]:
+                - /url: https://bookingmanagementsystem-lake.vercel.app/
+          - generic [ref=e463]:
+            - generic [ref=e464]: Web App • SaaS Platform
+            - heading "Booking Management System" [level=3] [ref=e465]
+            - paragraph [ref=e466]: Modern SaaS platform for property booking, occupancy management, cashflow tracking, and maintenance operations.
+            - link "Visit Live Site ↗" [ref=e468] [cursor=pointer]:
+              - /url: https://bookingmanagementsystem-lake.vercel.app/
+        - article [ref=e469]:
+          - generic [ref=e470]:
+            - img "Elevara Synergy - Human Growth Consulting Website" [ref=e471]
+            - generic [ref=e473]:
+              - generic [ref=e474]: Elevara Synergy
+              - generic [ref=e475]:
+                - generic [ref=e476]: React
+                - generic [ref=e477]: Tailwind
+                - generic [ref=e478]: Node.js
+          - generic [ref=e479]:
+            - generic [ref=e480]: Corporate • Consulting
+            - heading "Elevara Synergy" [level=3] [ref=e481]
+            - paragraph [ref=e482]: Human growth consulting platform with modern SaaS design, dynamic stats, and consultation booking system.
+        - article [ref=e483]:
+          - generic [ref=e484] [cursor=pointer]:
+            - img "Enterprise ERP System - Operations Dashboard" [ref=e485]
+            - generic [ref=e487]:
+              - generic [ref=e488]: Enterprise ERP System
+              - generic [ref=e489]:
+                - generic [ref=e490]: React
+                - generic [ref=e491]: Laravel
+                - generic [ref=e492]: MySQL
+                - generic [ref=e493]: WMS
+              - button "View Project ↗" [ref=e495]
+          - generic [ref=e496]:
+            - generic [ref=e497]: Web App • ERP System
+            - heading "Enterprise ERP System" [level=3] [ref=e498]
+            - paragraph [ref=e499]: Comprehensive ERP platform featuring HRIS dashboard, Warehouse WMS stock catalog, CRM funnel analytics, Procurement PO workflows, and Sales invoicing.
+            - button "View Project Details ↗" [ref=e501] [cursor=pointer]
+  - region [ref=e502]:
+    - generic [ref=e503]:
+      - generic [ref=e504]:
+        - generic [ref=e505]: Insights
+        - heading "Frequently Asked Questions" [level=2] [ref=e507]
+        - paragraph [ref=e508]: Everything you need to know before starting your project with us.
+      - generic [ref=e509]:
+        - generic [ref=e510]:
+          - button "How much does it cost to build a website?" [ref=e511] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e513]: +
+          - region:
+            - generic [ref=e514]: Project costs depend on scope, complexity, and requirements. A simple company profile website starts from a few million rupiah, while complex web applications vary significantly. We provide detailed, transparent quotes after understanding your needs — contact us for a free consultation.
+        - generic [ref=e515]:
+          - button "How long does development take?" [ref=e516] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e518]: +
+          - region:
+            - generic [ref=e519]: Timeline varies by project complexity. A landing page typically takes 1-3 days, company websites 3-5 days, and complex web applications or mobile apps 2–6 months. We provide clear timelines in our project proposal.
+        - generic [ref=e520]:
+          - button "Do you provide hosting and domain services?" [ref=e521] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e523]: +
+          - region:
+            - generic [ref=e524]: Yes! We can help you set up hosting and domain registration, or work with your existing provider. We recommend reliable hosting solutions based on your traffic needs and budget, and can manage everything for you.
+        - generic [ref=e525]:
+          - button "What maintenance and support do you offer?" [ref=e526] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e528]: +
+          - region:
+            - generic [ref=e529]: We offer flexible maintenance packages including regular updates, security patches, performance monitoring, bug fixes, and feature enhancements. 24/7 emergency support is available for critical issues to ensure your system stays online.
+        - generic [ref=e530]:
+          - button "Can you redesign or upgrade my existing website?" [ref=e531] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e533]: +
+          - region:
+            - generic [ref=e534]: Absolutely! We specialize in website redesigns and technology migrations. Whether you need a modern facelift or a complete rebuild with a new tech stack, we handle it while minimizing disruption to your current operations.
+        - generic [ref=e535]:
+          - button "Do you work with clients outside Indonesia?" [ref=e536] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e538]: +
+          - region:
+            - generic [ref=e539]: Yes! We work with clients internationally. Our team communicates in Bahasa Indonesia and English, and we're experienced with remote collaboration using modern project management and communication tools.
+        - generic [ref=e540]:
+          - button "What technologies do you specialize in?" [ref=e541] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e543]: +
+          - region:
+            - generic [ref=e544]: Our core stack includes React, Next.js, Vue.js for frontend; Node.js, Laravel, Python for backend; MySQL, PostgreSQL, MongoDB for databases; and AWS, Google Cloud for infrastructure. We select the best technology based on your specific project requirements.
+        - generic [ref=e545]:
+          - button "How do I get started with a project?" [ref=e546] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e548]: +
+          - region:
+            - generic [ref=e549]: Simply reach out via WhatsApp, email, or the contact form. We'll schedule a free consultation call to understand your requirements, then provide a detailed proposal with timeline and cost breakdown — no obligation.
+  - region [ref=e550]:
+    - generic [ref=e552]:
+      - paragraph [ref=e553]: Ready to Start?
+      - heading "Let's Build Something Amazing Together." [level=2] [ref=e555]: Let's Build SomethingAmazing Together.
+      - paragraph [ref=e556]: Whether you need a website, mobile app, or complete digital transformation — we're ready to make it happen.
+      - generic [ref=e557]:
+        - link "WhatsApp Us" [ref=e558] [cursor=pointer]:
+          - /url: https://wa.me/6208112603399
+        - link "📧 Send Email" [ref=e562] [cursor=pointer]:
+          - /url: mailto:benchcodedev@gmail.com
+        - link "View Portfolio" [ref=e563] [cursor=pointer]:
+          - /url: "#portfolio"
+      - generic [ref=e564]:
+        - generic [ref=e565]:
+          - generic [ref=e566]: ✅
+          - text: Free Consultation
+        - generic [ref=e567]:
+          - generic [ref=e568]: ✅
+          - text: No Commitment
+        - generic [ref=e569]:
+          - generic [ref=e570]: ✅
+          - text: Fast Response
+        - generic [ref=e571]:
+          - generic [ref=e572]: ✅
+          - text: 24/7 Support
+  - contentinfo "Site footer" [ref=e573]:
+    - generic [ref=e574]:
+      - generic [ref=e575]:
+        - generic [ref=e576]:
+          - generic [ref=e581]:
+            - text: BenchCode
+            - generic [ref=e582]: DEV
+          - paragraph [ref=e583]: Your trusted IT partner for digital transformation. We build modern websites, mobile apps, and scalable software solutions that drive business growth.
+          - generic [ref=e584]:
+            - link "WhatsApp" [ref=e585] [cursor=pointer]:
+              - /url: https://wa.me/6208112603399
+            - link "Email" [ref=e589] [cursor=pointer]:
+              - /url: mailto:benchcodedev@gmail.com
+            - link "LinkedIn" [ref=e593] [cursor=pointer]:
+              - /url: "#"
+            - link "GitHub" [ref=e597] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e600]:
+          - heading "Quick Links" [level=3] [ref=e601]
+          - list [ref=e602]:
+            - listitem [ref=e603]:
+              - link "Home" [ref=e604] [cursor=pointer]:
+                - /url: "#hero"
+            - listitem [ref=e605]:
+              - link "About Us" [ref=e606] [cursor=pointer]:
+                - /url: "#about"
+            - listitem [ref=e607]:
+              - link "Services" [ref=e608] [cursor=pointer]:
+                - /url: "#services"
+            - listitem [ref=e609]:
+              - link "Portfolio" [ref=e610] [cursor=pointer]:
+                - /url: "#portfolio"
+            - listitem [ref=e611]:
+              - link "Our Process" [ref=e612] [cursor=pointer]:
+                - /url: "#process"
+            - listitem [ref=e613]:
+              - link "FAQ" [ref=e614] [cursor=pointer]:
+                - /url: "#faq"
+        - generic [ref=e615]:
+          - heading "Services" [level=3] [ref=e616]
+          - list [ref=e617]:
+            - listitem [ref=e618]:
+              - link "Website Development" [ref=e619] [cursor=pointer]:
+                - /url: "#services"
+            - listitem [ref=e620]:
+              - link "Mobile Apps" [ref=e621] [cursor=pointer]:
+                - /url: "#services"
+            - listitem [ref=e622]:
+              - link "UI/UX Design" [ref=e623] [cursor=pointer]:
+                - /url: "#services"
+            - listitem [ref=e624]:
+              - link "IT Consulting" [ref=e625] [cursor=pointer]:
+                - /url: "#services"
+            - listitem [ref=e626]:
+              - link "Cloud Integration" [ref=e627] [cursor=pointer]:
+                - /url: "#services"
+            - listitem [ref=e628]:
+              - link "Automation" [ref=e629] [cursor=pointer]:
+                - /url: "#services"
+        - generic [ref=e630]:
+          - heading "Contact Us" [level=3] [ref=e631]
+          - generic [ref=e632]:
+            - generic [ref=e633]:
+              - generic [ref=e634]: 📧
+              - link "benchcodedev@gmail.com" [ref=e636] [cursor=pointer]:
+                - /url: mailto:benchcodedev@gmail.com
+            - generic [ref=e637]:
+              - generic [ref=e638]: 📱
+              - link "+62 811-2603-399" [ref=e640] [cursor=pointer]:
+                - /url: https://wa.me/6208112603399
+            - generic [ref=e641]:
+              - generic [ref=e642]: 🕐
+              - generic [ref=e643]: 24/7 Support Available
+            - generic [ref=e644]:
+              - generic [ref=e645]: 🌐
+              - generic [ref=e646]: Available Remotely — Indonesia & Worldwide
+      - generic [ref=e647]:
+        - paragraph [ref=e648]: © 2024 BenchCode Dev. All rights reserved. Built with ❤️ for digital excellence.
+        - paragraph [ref=e649]: IT Consultant & Software Development
+  - link "Chat with us on WhatsApp" [ref=e650] [cursor=pointer]:
+    - /url: https://wa.me/6208112603399

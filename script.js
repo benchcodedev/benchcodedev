@@ -374,7 +374,7 @@ function updateProcessLine() {
 
       cards.forEach(card => {
         const cardCat = card.getAttribute('data-category');
-        if (category === 'all' || cardCat === category) {
+        if (category === 'all' || cardCat === category || (cardCat && cardCat.split(/\s+/).includes(category))) {
           card.style.display = '';
           card.style.opacity = '0';
           card.style.transform = 'scale(0.95) translateY(10px)';
