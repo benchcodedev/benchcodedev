@@ -1,1140 +1,1036 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="BenchCode Dev — IT Consultant & Software Development Company. We help businesses accelerate digital transformation through websites, mobile apps, cloud solutions, automation, UI/UX design, and IT consulting." />
-  <meta name="keywords" content="IT consultant, software development, web development, mobile app, UI/UX design, cloud solutions, digital transformation, BenchCode Dev" />
-  <meta property="og:title" content="BenchCode Dev — IT Consultant & Software Development" />
-  <meta property="og:description" content="Empowering businesses through modern technology. Custom websites, mobile apps, cloud solutions, and IT consulting." />
-  <meta property="og:type" content="website" />
-  <meta name="robots" content="index, follow" />
+  <title>BenchCode Dev — IT Consultant &amp; Software Development</title>
+  <meta name="description" content="BenchCode Dev — IT Consultant &amp; Software Development Company. We help businesses accelerate digital transformation through websites, mobile apps, cloud solutions, automation, UI/UX design, and IT consulting." />
+  
+  <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-  <title>BenchCode Dev — IT Consultant & Software Development</title>
+
+  <!-- Google Fonts: Azeret Mono (Heartbeat Signature Monospace) & Playfair Display (GovEagle Style Brand Serif) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css?v=20261026e" />
 </head>
-<body>
+<body class="theme-light">
 
-  <!-- ── Scroll Progress ─────────────────────────────────────────── -->
-  <div id="scroll-progress" role="progressbar" aria-label="Page scroll progress"></div>
-
-  <!-- ── Cursor Glow ────────────────────────────────────────────── -->
-  <div id="cursor-glow" aria-hidden="true"></div>
-
-  <!-- ── Loading Screen ─────────────────────────────────────────── -->
-  <div id="loading-screen" role="status" aria-label="Loading BenchCode Dev">
-    <div class="loader-logo">
-      <svg class="loader-bracket" viewBox="0 0 60 70" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M18 4H8a4 4 0 0 0-4 4v54a4 4 0 0 0 4 4h10" stroke="#1E5FAF" stroke-width="6" stroke-linecap="round"/>
-        <path d="M42 4h10a4 4 0 0 1 4 4v54a4 4 0 0 1-4 4H42" stroke="#1E5FAF" stroke-width="6" stroke-linecap="round"/>
-        <line x1="16" y1="26" x2="34" y2="26" stroke="#27B084" stroke-width="5" stroke-linecap="round"/>
-        <line x1="16" y1="38" x2="28" y2="38" stroke="#27B084" stroke-width="5" stroke-linecap="round"/>
-      </svg>
-      <div class="loader-text">BenchCode <span>Dev</span></div>
-    </div>
-    <div class="loader-bar">
-      <div class="loader-bar-fill"></div>
-    </div>
-  </div>
-
-  <!-- ── Navigation ─────────────────────────────────────────────── -->
-  <nav id="navbar" role="navigation" aria-label="Main navigation">
-    <div class="nav-inner">
-      <a href="#hero" class="nav-logo" aria-label="BenchCode Dev Home">
-        <div class="nav-logo-mark">
-          <svg width="40" height="46" viewBox="0 0 60 70" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M18 4H8a4 4 0 0 0-4 4v54a4 4 0 0 0 4 4h10" stroke="#1E5FAF" stroke-width="6" stroke-linecap="round"/>
-            <path d="M42 4h10a4 4 0 0 1 4 4v54a4 4 0 0 1-4 4H42" stroke="#1E5FAF" stroke-width="6" stroke-linecap="round"/>
-            <line x1="16" y1="26" x2="34" y2="26" stroke="#27B084" stroke-width="5" stroke-linecap="round"/>
-            <line x1="16" y1="38" x2="28" y2="38" stroke="#27B084" stroke-width="5" stroke-linecap="round"/>
-          </svg>
-        </div>
-        <div class="nav-logo-text">BenchCode<span class="dev-tag">DEV</span></div>
+  <!-- ── Floating Minimal Header (Heartbeat Placement + Brand Logo) ── -->
+  <header class="hb-header">
+    <div class="hb-header-inner">
+      <a href="#hero" class="hb-logo" aria-label="BenchCode Dev Home">
+        <!-- Official Logo SVG from favicon -->
+        <svg class="hb-logo-svg" viewBox="0 0 60 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 4H8a4 4 0 0 0-4 4v54a4 4 0 0 0 4 4h10" stroke="#1E5FAF" stroke-width="7" stroke-linecap="round"/>
+          <path d="M42 4h10a4 4 0 0 1 4 4v54a4 4 0 0 1-4 4H42" stroke="#1E5FAF" stroke-width="7" stroke-linecap="round"/>
+          <line x1="16" y1="26" x2="34" y2="26" stroke="#27B084" stroke-width="6" stroke-linecap="round"/>
+          <line x1="16" y1="38" x2="28" y2="38" stroke="#27B084" stroke-width="6" stroke-linecap="round"/>
+        </svg>
+        <span class="hb-logo-text">benchcode<span class="brand-ext">.dev</span></span>
       </a>
 
-      <ul class="nav-menu" role="list">
-        <li><a href="#hero" class="nav-link active">Home</a></li>
-        <li><a href="#about" class="nav-link">About</a></li>
-        <li><a href="#services" class="nav-link">Services</a></li>
-        <li><a href="#why" class="nav-link">Solutions</a></li>
-        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
-        <li><a href="#process" class="nav-link">Process</a></li>
-        <li><a href="#technologies" class="nav-link">Technologies</a></li>
-        <li><a href="#faq" class="nav-link">Insights</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
-      </ul>
+      <div class="hb-header-right">
+        <div class="hb-status-badge">
+          <span class="hb-status-dot"></span>
+          <span>AVAILABLE FOR NEW PROJECTS</span>
+        </div>
+        
+        <!-- Theme Toggle (Light / Dark) -->
+        <button id="theme-toggle" class="hb-theme-btn" aria-label="Toggle theme" title="Toggle Light / Dark mode">
+          <span id="theme-icon">◐</span>
+        </button>
 
-      <div class="nav-right">
-        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
-          <svg id="icon-sun" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" style="display:none">
-            <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
-            <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
-          </svg>
-          <svg id="icon-moon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-          </svg>
-        </button>
-        <a href="#contact" class="btn btn-primary btn-sm magnetic-btn">Book Free Consultation</a>
-        <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
-          <span></span><span></span><span></span>
-        </button>
+        <a href="https://wa.me/6208112603399?text=Halo%20BenchCode%20Dev,%20saya%20ingin%20konsultasi%20mengenai%20proyek%20software/web." target="_blank" rel="noopener noreferrer" class="hb-talk-btn">
+          LET’S TALK ↗
+        </a>
       </div>
     </div>
+  </header>
 
-    <!-- Mobile Menu -->
-    <div class="nav-mobile" id="nav-mobile" role="menu">
-      <a href="#hero" class="nav-link" role="menuitem">Home</a>
-      <a href="#about" class="nav-link" role="menuitem">About</a>
-      <a href="#services" class="nav-link" role="menuitem">Services</a>
-      <a href="#why" class="nav-link" role="menuitem">Solutions</a>
-      <a href="#portfolio" class="nav-link" role="menuitem">Portfolio</a>
-      <a href="#process" class="nav-link" role="menuitem">Process</a>
-      <a href="#technologies" class="nav-link" role="menuitem">Technologies</a>
-      <a href="#faq" class="nav-link" role="menuitem">Insights</a>
-      <a href="#contact" class="nav-link" role="menuitem">Contact</a>
-      <a href="#contact" class="btn btn-primary">Book Free Consultation</a>
-    </div>
-  </nav>
+  <main class="hb-main">
 
-  <!-- ── Hero Section ───────────────────────────────────────────── -->
-  <section id="hero" aria-label="Hero section">
-    <div class="hero-bg">
-      <canvas id="particles-canvas" aria-hidden="true"></canvas>
-      <div class="hero-gradient"></div>
-      <div class="hero-shape hero-shape-1" aria-hidden="true"></div>
-      <div class="hero-shape hero-shape-2" aria-hidden="true"></div>
-    </div>
+    <!-- ── 1. Hero Section (Heartbeat Exact Placement + Live Copy) ── -->
+    <section id="hero" class="hb-section hb-hero-section">
+      
+      <!-- Top Kicker -->
+      <div class="hb-hero-kicker">
+        <span class="kicker-tag">[ 00 // BENCHCODE DEV ]</span>
+        <span>IT CONSULTANT &amp; SOFTWARE DEVELOPMENT COMPANY</span>
+      </div>
 
-    <div class="container">
-      <div class="hero-inner">
-        <div class="hero-content">
-          <div class="hero-badge">
-            <span class="badge-dot" aria-hidden="true"></span>
-            🚀 Trusted IT Partner for Businesses
-          </div>
+      <!-- Giant Stacked Monospace Headline -->
+      <h1 class="hb-hero-title">
+        <span>EMPOWERING BUSINESSES</span>
+        <span class="hero-title-accent">THROUGH TECHNOLOGY</span>
+      </h1>
 
-          <h1 class="hero-title">
-            Empowering Businesses<br>
-            <span class="line-accent">Through Technology</span>
-          </h1>
-
-          <p class="hero-description">
+      <!-- Two-Column Statement Grid (Heartbeat Placement + Live Copy) -->
+      <div class="hb-hero-split-grid">
+        <div class="hb-split-col">
+          <p class="hb-body-lead">
             BenchCode Dev helps businesses accelerate digital transformation through modern websites, mobile applications, cloud solutions, business automation, UI/UX design, and IT consulting.
           </p>
-
-          <div class="hero-actions">
-            <a href="#contact" class="btn btn-primary btn-lg magnetic-btn" id="cta-start-project">
-              <span>🚀</span> Start Your Project
-            </a>
-            <a href="#portfolio" class="btn btn-outline btn-lg">
-              View Portfolio →
-            </a>
-          </div>
-
-          <div class="hero-stats">
-            <div class="hero-stat">
-              <div class="hero-stat-num"><span class="counter" data-target="10">0</span>+</div>
-              <div class="hero-stat-label">Projects Completed</div>
-            </div>
-            <div class="hero-stat">
-              <div class="hero-stat-num"><span class="counter" data-target="10">0</span>+</div>
-              <div class="hero-stat-label">Happy Clients</div>
-            </div>
-            <div class="hero-stat">
-              <div class="hero-stat-num"><span class="counter" data-target="3">0</span>+</div>
-              <div class="hero-stat-label">Years Experience</div>
-            </div>
-            <div class="hero-stat">
-              <div class="hero-stat-num">24<span>/</span>7</div>
-              <div class="hero-stat-label">Support</div>
-            </div>
-          </div>
         </div>
-
-        <!-- Hero Dashboard Visual -->
-        <div class="hero-visual" aria-hidden="true">
-          <div class="hero-dashboard">
-            <div class="dashboard-main">
-              <div class="dashboard-header">
-                <div class="dashboard-dots">
-                  <span></span><span></span><span></span>
-                </div>
-                <div class="dashboard-title-bar">benchcode-project.dev</div>
-              </div>
-
-              <div class="dashboard-body">
-                <div class="dash-chart-area">
-                  <div class="chart-bar"></div>
-                  <div class="chart-bar"></div>
-                  <div class="chart-bar"></div>
-                  <div class="chart-bar"></div>
-                  <div class="chart-bar"></div>
-                  <div class="chart-bar"></div>
-                  <div class="chart-bar"></div>
-                </div>
-
-                <div class="dash-metrics">
-                  <div class="dash-metric">
-                    <div class="dash-metric-val">128</div>
-                    <div class="dash-metric-label">Commits</div>
-                  </div>
-                  <div class="dash-metric">
-                    <div class="dash-metric-val green">98%</div>
-                    <div class="dash-metric-label">Uptime</div>
-                  </div>
-                  <div class="dash-metric">
-                    <div class="dash-metric-val">2.1s</div>
-                    <div class="dash-metric-label">Load Time</div>
-                  </div>
-                </div>
-
-                <div class="dash-code-snippet">
-                  <div class="code-line"><span class="code-num">1</span><span><span class="kw">const</span> <span class="fn">buildApp</span> = <span class="kw">async</span> () =&gt; {</span></div>
-                  <div class="code-line"><span class="code-num">2</span><span>  <span class="kw">await</span> <span class="fn">deploy</span>(<span class="str">'production'</span>);</span></div>
-                  <div class="code-line"><span class="code-num">3</span><span>  <span class="fn">console</span>.<span class="fn">log</span>(<span class="str">'✅ Done!'</span>);</span></div>
-                  <div class="code-line"><span class="code-num">4</span><span>};</span></div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Floating cards -->
-            <div class="hero-float-card card-1 glass">
-              <div class="float-icon blue">⚡</div>
-              <div class="float-info">
-                <div class="float-label">Performance</div>
-                <div class="float-val">99 / 100</div>
-              </div>
-            </div>
-
-            <div class="hero-float-card card-2 glass">
-              <div class="float-icon green">✅</div>
-              <div class="float-info">
-                <div class="float-label">Build Status</div>
-                <div class="float-val">Success</div>
-              </div>
-            </div>
-
-            <div class="hero-float-card card-3 glass">
-              <div class="float-icon orange">📊</div>
-              <div class="float-info">
-                <div class="float-label">Traffic Today</div>
-                <div class="float-val">+24.3%</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── About Section ──────────────────────────────────────────── -->
-  <section id="about" class="section" aria-labelledby="about-title">
-    <div class="container">
-      <div class="about-grid">
-
-        <div class="about-visual reveal reveal-left">
-          <div class="about-image-wrap">
-            <div class="about-illustration">
-              <div class="illus-row">
-                <div class="illus-card">
-                  <div class="illus-icon">🌐</div>
-                  <div class="illus-info">
-                    <div class="illus-title">Web Development</div>
-                    <div class="illus-sub">React • Next.js • Laravel</div>
-                  </div>
-                </div>
-                <div class="illus-card">
-                  <div class="illus-icon">📱</div>
-                  <div class="illus-info">
-                    <div class="illus-title">Mobile Apps</div>
-                    <div class="illus-sub">Android • iOS • Cross-Platform</div>
-                  </div>
-                </div>
-              </div>
-              <div class="illus-row">
-                <div class="illus-card">
-                  <div class="illus-icon">☁️</div>
-                  <div class="illus-info">
-                    <div class="illus-title">Cloud Solutions</div>
-                    <div class="illus-sub">AWS • GCP • Docker</div>
-                  </div>
-                </div>
-                <div class="illus-card">
-                  <div class="illus-icon">🤖</div>
-                  <div class="illus-info">
-                    <div class="illus-title">AI Automation</div>
-                    <div class="illus-sub">ML • APIs • Integrations</div>
-                  </div>
-                </div>
-              </div>
-              <div class="illus-row">
-                <div class="illus-card">
-                  <div class="illus-icon">🎨</div>
-                  <div class="illus-info">
-                    <div class="illus-title">UI/UX Design</div>
-                    <div class="illus-sub">Figma • Wireframe • Prototype</div>
-                  </div>
-                </div>
-                <div class="illus-card">
-                  <div class="illus-icon">🔒</div>
-                  <div class="illus-info">
-                    <div class="illus-title">Security First</div>
-                    <div class="illus-sub">SSL • Firewall • Backup</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="about-content reveal reveal-right">
-          <div class="section-tag"><span class="dot"></span> About BenchCode Dev</div>
-          <h2 id="about-title" class="section-title">
-            Technology Partner for <span class="highlight">Growing Businesses</span>
-          </h2>
-          <p class="section-subtitle">
+        <div class="hb-split-col">
+          <p class="hb-body-lead">
             We focus on helping startups, SMEs, and enterprises build scalable digital products with modern technology. From idea to deployment — BenchCode Dev is your trusted partner every step of the way.
           </p>
-          <p style="margin-top: 16px; font-size: 15px; color: var(--text-muted); line-height: 1.75;">
+          <div class="hb-hero-links">
+            <a href="https://wa.me/6208112603399?text=Halo%20BenchCode%20Dev,%20saya%20ingin%20konsultasi%20mengenai%20proyek%20software/web." target="_blank" rel="noopener noreferrer" class="hb-cta-pill">
+              START YOUR PROJECT ↗
+            </a>
+            <a href="#proof" class="hb-inline-link">
+              VIEW PORTFOLIO ↓
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ── 2. Mirror Section (Why BenchCode Dev / Built Different, Built Better) ── -->
+    <section class="hb-section hb-mirror-section">
+      
+      <div class="hb-section-header">
+        <div class="section-kicker">[ 01 // WHY BENCHCODE DEV ]</div>
+        <h2 class="hb-section-h2">
+          Built Different, Built Better
+        </h2>
+        <p class="hb-section-lead">
+          We combine technical expertise with business understanding to deliver results that matter.
+        </p>
+      </div>
+
+      <!-- 3-Column Bordered Editorial Grid -->
+      <div class="hb-3col-grid">
+        
+        <article class="hb-col-card">
+          <div class="hb-card-num">01.</div>
+          <h3 class="hb-card-h3">Scalable Architecture</h3>
+          <p class="hb-card-body">
+            Built to grow with your business. Our solutions handle today's needs and tomorrow's demands with clean code and modern standards.
+          </p>
+        </article>
+
+        <article class="hb-col-card">
+          <div class="hb-card-num">02.</div>
+          <h3 class="hb-card-h3">Clean Code &amp; Modern Tech Stack</h3>
+          <p class="hb-card-body">
+            Maintainable, well-documented code following industry best practices and proven modern technologies to ensure your product stays relevant and competitive.
+          </p>
+        </article>
+
+        <article class="hb-col-card">
+          <div class="hb-card-num">03.</div>
+          <h3 class="hb-card-h3">Security First &amp; Fast Delivery</h3>
+          <p class="hb-card-body">
+            Every project is built with security at its core — protecting your data and your users. Agile development methodology ensures on-time delivery without compromising on quality.
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- ── 3. Technology Partner for Growing Businesses (High-Stakes & Stats) ── -->
+    <section class="hb-section hb-stakes-section">
+      <div class="hb-stakes-grid">
+        <div class="hb-stakes-left">
+          <div class="section-kicker">[ 02 // ABOUT BENCHCODE DEV ]</div>
+          <h2 class="hb-stakes-h2">
+            Technology Partner<br>
+            <span class="stakes-highlight">for Growing</span><br>
+            Businesses
+          </h2>
+        </div>
+        <div class="hb-stakes-right">
+          <p class="hb-stakes-lead">
             Our team of experienced engineers, designers, and consultants work together to deliver high-quality solutions that meet your business goals. We don't just build software — we build partnerships that last.
           </p>
-
-          <div class="about-stats">
-            <div class="stat-card reveal reveal-scale reveal-delay-1">
-              <div class="stat-num"><span class="counter" data-target="10">0</span><span class="stat-accent">+</span></div>
-              <div class="stat-label">Projects Completed</div>
+          <div class="hb-stats-strip">
+            <div class="hb-stat-item">
+              <span class="hb-stat-num">10<span class="stat-plus">+</span></span>
+              <span class="hb-stat-label">PROJECTS COMPLETED</span>
             </div>
-            <div class="stat-card reveal reveal-scale reveal-delay-2">
-              <div class="stat-num"><span class="counter" data-target="10">0</span><span class="stat-accent">+</span></div>
-              <div class="stat-label">Happy Clients</div>
+            <div class="hb-stat-item">
+              <span class="hb-stat-num">10<span class="stat-plus">+</span></span>
+              <span class="hb-stat-label">HAPPY CLIENTS</span>
             </div>
-            <div class="stat-card reveal reveal-scale reveal-delay-3">
-              <div class="stat-num"><span class="counter" data-target="3">0</span><span class="stat-accent">+</span></div>
-              <div class="stat-label">Years Experience</div>
-            </div>
-            <div class="stat-card reveal reveal-scale reveal-delay-4">
-              <div class="stat-num">24<span class="stat-accent">/7</span></div>
-              <div class="stat-label">Support Availability</div>
+            <div class="hb-stat-item">
+              <span class="hb-stat-num">24<span class="stat-slash">/</span>7</span>
+              <span class="hb-stat-label">DEDICATED SUPPORT</span>
             </div>
           </div>
         </div>
-
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ── Services Section ───────────────────────────────────────── -->
-  <section id="services" class="section" aria-labelledby="services-title">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-tag"><span class="dot"></span> Our Services</div>
-        <h2 id="services-title" class="section-title">Everything You Need to <span class="highlight">Scale Digitally</span></h2>
-        <p class="section-subtitle">From concept to launch, we provide end-to-end digital solutions tailored to your business needs.</p>
+    <!-- ── 4. Services Section (Everything You Need to Scale Digitally) ── -->
+    <section id="services" class="hb-section hb-services-section">
+      <div class="hb-section-header">
+        <div class="section-kicker">[ 03 // OUR SERVICES ]</div>
+        <h2 class="hb-section-h2">Everything You Need to Scale Digitally</h2>
+        <p class="hb-section-lead">
+          From concept to launch, we provide end-to-end digital solutions tailored to your business needs.
+        </p>
       </div>
 
-      <div class="services-grid">
-
-        <article class="service-card reveal reveal-delay-1">
-          <div class="service-icon blue">🌐</div>
-          <h3 class="service-title">Website Development</h3>
-          <p class="service-desc">
+      <div class="hb-services-grid">
+        
+        <article class="hb-service-card">
+          <div class="hb-service-top">
+            <span class="hb-service-num">01 / WEB</span>
+            <span class="hb-service-icon">🌐</span>
+          </div>
+          <h3 class="hb-service-title">Website Development</h3>
+          <p class="hb-service-desc">
             Professional websites designed to convert visitors into customers. From company profiles to complex web applications.
           </p>
-          <div class="service-tags">
-            <span class="service-tag">Company Profile</span>
-            <span class="service-tag">Corporate Website</span>
-            <span class="service-tag">Landing Page</span>
-            <span class="service-tag">E-Commerce</span>
-            <span class="service-tag">Web App</span>
+          <div class="hb-service-tags">
+            <span class="hb-service-tag">Company Profile</span>
+            <span class="hb-service-tag">Corporate Website</span>
+            <span class="hb-service-tag">Landing Page</span>
+            <span class="hb-service-tag">Web App</span>
           </div>
         </article>
 
-        <article class="service-card reveal reveal-delay-2">
-          <div class="service-icon green">📱</div>
-          <h3 class="service-title">Mobile App Development</h3>
-          <p class="service-desc">
+        <article class="hb-service-card">
+          <div class="hb-service-top">
+            <span class="hb-service-num">02 / MOBILE</span>
+            <span class="hb-service-icon">📱</span>
+          </div>
+          <h3 class="hb-service-title">Mobile App Development</h3>
+          <p class="hb-service-desc">
             Native and cross-platform mobile applications that deliver exceptional user experiences on any device.
           </p>
-          <div class="service-tags">
-            <span class="service-tag">Android</span>
-            <span class="service-tag">iOS</span>
-            <span class="service-tag">Cross Platform</span>
-            <span class="service-tag">React Native</span>
+          <div class="hb-service-tags">
+            <span class="hb-service-tag">Android</span>
+            <span class="hb-service-tag">iOS</span>
+            <span class="hb-service-tag">React Native</span>
+            <span class="hb-service-tag">Cross Platform</span>
           </div>
         </article>
 
-        <article class="service-card reveal reveal-delay-3">
-          <div class="service-icon purple">🎨</div>
-          <h3 class="service-title">UI/UX Design</h3>
-          <p class="service-desc">
+        <article class="hb-service-card">
+          <div class="hb-service-top">
+            <span class="hb-service-num">03 / DESIGN</span>
+            <span class="hb-service-icon">🎨</span>
+          </div>
+          <h3 class="hb-service-title">UI/UX Design</h3>
+          <p class="hb-service-desc">
             User-centered design that combines aesthetics with functionality. We create interfaces users love to interact with.
           </p>
-          <div class="service-tags">
-            <span class="service-tag">Wireframe</span>
-            <span class="service-tag">Prototype</span>
-            <span class="service-tag">User Research</span>
-            <span class="service-tag">Design System</span>
+          <div class="hb-service-tags">
+            <span class="hb-service-tag">Wireframe</span>
+            <span class="hb-service-tag">Prototype</span>
+            <span class="hb-service-tag">User Research</span>
+            <span class="hb-service-tag">Design System</span>
           </div>
         </article>
 
-        <article class="service-card reveal reveal-delay-1">
-          <div class="service-icon orange">💡</div>
-          <h3 class="service-title">IT Consulting</h3>
-          <p class="service-desc">
+        <article class="hb-service-card">
+          <div class="hb-service-top">
+            <span class="hb-service-num">04 / CONSULTING</span>
+            <span class="hb-service-icon">💡</span>
+          </div>
+          <h3 class="hb-service-title">IT Consulting</h3>
+          <p class="hb-service-desc">
             Strategic technology advisory to help your business make smarter decisions and plan for sustainable growth.
           </p>
-          <div class="service-tags">
-            <span class="service-tag">Digital Transformation</span>
-            <span class="service-tag">System Planning</span>
-            <span class="service-tag">Architecture</span>
+          <div class="hb-service-tags">
+            <span class="hb-service-tag">Digital Transformation</span>
+            <span class="hb-service-tag">System Planning</span>
+            <span class="hb-service-tag">Architecture</span>
           </div>
         </article>
 
-        <article class="service-card reveal reveal-delay-2">
-          <div class="service-icon teal">☁️</div>
-          <h3 class="service-title">Cloud & API Integration</h3>
-          <p class="service-desc">
+        <article class="hb-service-card">
+          <div class="hb-service-top">
+            <span class="hb-service-num">05 / CLOUD</span>
+            <span class="hb-service-icon">☁️</span>
+          </div>
+          <h3 class="hb-service-title">Cloud &amp; API Integration</h3>
+          <p class="hb-service-desc">
             Seamlessly connect your systems with modern cloud infrastructure and third-party API integrations.
           </p>
-          <div class="service-tags">
-            <span class="service-tag">AWS</span>
-            <span class="service-tag">Google Cloud</span>
-            <span class="service-tag">API Integration</span>
-            <span class="service-tag">Docker</span>
+          <div class="hb-service-tags">
+            <span class="hb-service-tag">AWS</span>
+            <span class="hb-service-tag">Google Cloud</span>
+            <span class="hb-service-tag">Docker</span>
+            <span class="hb-service-tag">RESTful APIs</span>
           </div>
         </article>
 
-        <article class="service-card reveal reveal-delay-3">
-          <div class="service-icon red">⚙️</div>
-          <h3 class="service-title">Automation Solutions</h3>
-          <p class="service-desc">
-            Streamline your workflows and eliminate repetitive tasks with intelligent automation and AI-powered tools.
+        <article class="hb-service-card">
+          <div class="hb-service-top">
+            <span class="hb-service-num">06 / AUTOMATION</span>
+            <span class="hb-service-icon">⚙️</span>
+          </div>
+          <h3 class="hb-service-title">Automation &amp; Custom ERP</h3>
+          <p class="hb-service-desc">
+            Streamline your workflows and eliminate repetitive tasks with intelligent automation and bespoke ERP systems.
           </p>
-          <div class="service-tags">
-            <span class="service-tag">AI Integration</span>
-            <span class="service-tag">Process Automation</span>
-            <span class="service-tag">ERP</span>
-            <span class="service-tag">CRM</span>
+          <div class="hb-service-tags">
+            <span class="hb-service-tag">Process Automation</span>
+            <span class="hb-service-tag">Custom ERP</span>
+            <span class="hb-service-tag">CRM</span>
+            <span class="hb-service-tag">AI Integration</span>
           </div>
         </article>
 
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ── Why Choose Us ──────────────────────────────────────────── -->
-  <section id="why" class="section" aria-labelledby="why-title">
-    <div class="why-bg-shape" aria-hidden="true"></div>
-    <div class="container">
-      <div class="section-header">
-        <div class="section-tag"><span class="dot"></span> Why BenchCode Dev</div>
-        <h2 id="why-title" class="section-title">Built Different, <span class="highlight">Built Better</span></h2>
-        <p class="section-subtitle">We combine technical expertise with business understanding to deliver results that matter.</p>
+    <!-- ── 5. Case Studies Section (Heartbeat Bento Works Grid) ──── -->
+    <section id="proof" class="hb-section hb-cases-section">
+      
+      <div class="hb-section-header">
+        <div class="section-kicker">[ 04 // FEATURED PORTFOLIO ]</div>
+        <h2 class="hb-section-h2">
+          Featured Portfolio
+        </h2>
+        <p class="hb-section-lead">
+          A selection of projects we've delivered for clients across various industries.
+        </p>
       </div>
 
-      <div class="why-grid">
-        <div class="why-card reveal reveal-delay-1">
-          <div class="why-icon">👨‍💻</div>
-          <h3 class="why-title">Experienced Team</h3>
-          <p class="why-desc">Seasoned developers, designers, and consultants with proven track records across industries.</p>
-        </div>
-        <div class="why-card reveal reveal-delay-2">
-          <div class="why-icon">📐</div>
-          <h3 class="why-title">Scalable Architecture</h3>
-          <p class="why-desc">Built to grow with your business. Our solutions handle today's needs and tomorrow's demands.</p>
-        </div>
-        <div class="why-card reveal reveal-delay-3">
-          <div class="why-icon">✨</div>
-          <h3 class="why-title">Clean Code</h3>
-          <p class="why-desc">Maintainable, well-documented code following industry best practices and modern standards.</p>
-        </div>
-        <div class="why-card reveal reveal-delay-1">
-          <div class="why-icon">🔒</div>
-          <h3 class="why-title">Security First</h3>
-          <p class="why-desc">Every project is built with security at its core — protecting your data and your users.</p>
-        </div>
-        <div class="why-card reveal reveal-delay-2">
-          <div class="why-icon">⚡</div>
-          <h3 class="why-title">Modern Tech Stack</h3>
-          <p class="why-desc">Always using the latest, proven technologies to ensure your product stays relevant and competitive.</p>
-        </div>
-        <div class="why-card reveal reveal-delay-3">
-          <div class="why-icon">🚀</div>
-          <h3 class="why-title">Fast Delivery</h3>
-          <p class="why-desc">Agile development methodology ensures on-time delivery without compromising on quality.</p>
-        </div>
-        <div class="why-card reveal reveal-delay-1">
-          <div class="why-icon">📱</div>
-          <h3 class="why-title">Responsive Design</h3>
-          <p class="why-desc">Every pixel-perfect design works flawlessly across all devices and screen sizes.</p>
-        </div>
-        <div class="why-card reveal reveal-delay-2">
-          <div class="why-icon">🔍</div>
-          <h3 class="why-title">SEO Friendly</h3>
-          <p class="why-desc">Optimized for search engines from day one — helping your business get found online.</p>
-        </div>
-        <div class="why-card reveal reveal-delay-3">
-          <div class="why-icon">🤝</div>
-          <h3 class="why-title">Long-term Support</h3>
-          <p class="why-desc">We're your long-term partner — providing maintenance, updates, and ongoing support.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+      <!-- Bento Works Container -->
+      <div class="hb-bento-works-container">
 
-  <!-- ── Process Section ────────────────────────────────────────── -->
-  <section id="process" class="section" aria-labelledby="process-title">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-tag"><span class="dot"></span> How We Work</div>
-        <h2 id="process-title" class="section-title">Our <span class="highlight">Development Process</span></h2>
-        <p class="section-subtitle">A proven, systematic approach that ensures quality delivery from day one.</p>
-      </div>
-
-      <div class="process-timeline">
-        <div class="process-line"><div class="process-line-fill" id="process-line-fill"></div></div>
-
-        <div class="process-step reveal">
-          <div class="process-marker">
-            <div class="process-num">01</div>
-          </div>
-          <div class="process-content">
-            <h3 class="process-step-title"><span class="process-step-icon">🔍</span> Discovery</h3>
-            <p class="process-step-desc">We dive deep into your business goals, target audience, competitors, and requirements. This phase sets the foundation for everything that follows.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal reveal-delay-1">
-          <div class="process-marker">
-            <div class="process-num">02</div>
-          </div>
-          <div class="process-content">
-            <h3 class="process-step-title"><span class="process-step-icon">📋</span> Planning</h3>
-            <p class="process-step-desc">Detailed project roadmap, technology selection, architecture planning, timeline definition, and resource allocation. No surprises.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal reveal-delay-2">
-          <div class="process-marker">
-            <div class="process-num">03</div>
-          </div>
-          <div class="process-content">
-            <h3 class="process-step-title"><span class="process-step-icon">🎨</span> UI/UX Design</h3>
-            <p class="process-step-desc">Wireframes, prototypes, and high-fidelity designs crafted with your brand identity. We iterate until you love it.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal reveal-delay-3">
-          <div class="process-marker">
-            <div class="process-num">04</div>
-          </div>
-          <div class="process-content">
-            <h3 class="process-step-title"><span class="process-step-icon">⚡</span> Development</h3>
-            <p class="process-step-desc">Clean, scalable code built with modern frameworks. Regular sprint reviews keep you informed and in control throughout.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal reveal-delay-1">
-          <div class="process-marker">
-            <div class="process-num">05</div>
-          </div>
-          <div class="process-content">
-            <h3 class="process-step-title"><span class="process-step-icon">🧪</span> Testing</h3>
-            <p class="process-step-desc">Comprehensive QA testing including functionality, performance, security, and cross-browser/device compatibility.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal reveal-delay-2">
-          <div class="process-marker">
-            <div class="process-num">06</div>
-          </div>
-          <div class="process-content">
-            <h3 class="process-step-title"><span class="process-step-icon">🚀</span> Deployment</h3>
-            <p class="process-step-desc">Smooth, zero-downtime deployment to production with full monitoring setup and performance optimization.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal reveal-delay-3">
-          <div class="process-marker">
-            <div class="process-num">07</div>
-          </div>
-          <div class="process-content">
-            <h3 class="process-step-title"><span class="process-step-icon">🔧</span> Maintenance</h3>
-            <p class="process-step-desc">Ongoing support, security updates, performance monitoring, and feature enhancements to keep your product at its best.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── Technologies ───────────────────────────────────────────── -->
-  <section id="technologies" class="section" aria-labelledby="tech-title">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-tag"><span class="dot"></span> Our Stack</div>
-        <h2 id="tech-title" class="section-title">Modern <span class="highlight">Technology Stack</span></h2>
-        <p class="section-subtitle">We work with industry-leading technologies to build future-proof solutions.</p>
-      </div>
-
-      <div class="tech-categories">
-        <div class="tech-category reveal">
-          <div class="tech-cat-title">Frontend</div>
-          <div class="tech-badges">
-            <span class="tech-badge"><img src="assets/tech/vue.svg" alt="Vue.js" width="18" height="18" /> Vue.js</span>
-            <span class="tech-badge"><img src="assets/tech/react.svg" alt="React.js" width="18" height="18" /> React.js</span>
-            <span class="tech-badge"><img src="assets/tech/nextjs.svg" alt="Next.js" width="18" height="18" /> Next.js</span>
-            <span class="tech-badge"><img src="assets/tech/css3.svg" alt="CSS" width="18" height="18" /> CSS</span>
-            <span class="tech-badge"><img src="assets/tech/html5.svg" alt="HTML5" width="18" height="18" /> HTML5</span>
-            <span class="tech-badge"><img src="assets/tech/tailwind.svg" alt="Tailwind" width="18" height="18" /> Tailwind</span>
-            <span class="tech-badge"><img src="assets/tech/bootstrap.svg" alt="Bootstrap" width="18" height="18" /> Bootstrap</span>
-          </div>
-        </div>
-
-        <div class="tech-category reveal reveal-delay-1">
-          <div class="tech-cat-title">Backend</div>
-          <div class="tech-badges">
-            <span class="tech-badge"><img src="assets/tech/laravel.svg" alt="Laravel" width="18" height="18" /> Laravel</span>
-            <span class="tech-badge"><img src="assets/tech/php.svg" alt="PHP" width="18" height="18" /> PHP</span>
-            <span class="tech-badge"><img src="assets/tech/nodejs.svg" alt="Node.js" width="18" height="18" /> Node.js</span>
-            <span class="tech-badge"><img src="assets/tech/python.svg" alt="Python" width="18" height="18" /> Python</span>
-            <span class="tech-badge"><img src="assets/tech/java.svg" alt="Java" width="18" height="18" /> Java</span>
-          </div>
-        </div>
-
-        <div class="tech-category reveal reveal-delay-2">
-          <div class="tech-cat-title">Database</div>
-          <div class="tech-badges">
-            <span class="tech-badge"><img src="assets/tech/mysql.svg" alt="MySQL" width="18" height="18" /> MySQL</span>
-            <span class="tech-badge"><img src="assets/tech/postgresql.svg" alt="PostgreSQL" width="18" height="18" /> PostgreSQL</span>
-            <span class="tech-badge"><img src="assets/tech/mongodb.svg" alt="MongoDB" width="18" height="18" /> MongoDB</span>
-          </div>
-        </div>
-
-        <div class="tech-category reveal reveal-delay-3">
-          <div class="tech-cat-title">Cloud & DevOps</div>
-          <div class="tech-badges">
-            <span class="tech-badge"><img src="assets/tech/aws.svg" alt="AWS" width="18" height="18" /> AWS</span>
-            <span class="tech-badge"><img src="assets/tech/gcp.svg" alt="Google Cloud" width="18" height="18" /> Google Cloud</span>
-            <span class="tech-badge"><img src="assets/tech/cloudflare.svg" alt="Cloudflare" width="18" height="18" /> Cloudflare</span>
-            <span class="tech-badge"><img src="assets/tech/docker.svg" alt="Docker" width="18" height="18" /> Docker</span>
-          </div>
-        </div>
-
-        <div class="tech-category reveal reveal-delay-1">
-          <div class="tech-cat-title">Tools</div>
-          <div class="tech-badges">
-            <span class="tech-badge"><img src="assets/tech/github.svg" alt="GitHub" width="18" height="18" /> GitHub</span>
-            <span class="tech-badge"><img src="assets/tech/figma.svg" alt="Figma" width="18" height="18" /> Figma</span>
-            <span class="tech-badge"><img src="assets/tech/postman.svg" alt="Postman" width="18" height="18" /> Postman</span>
-            <span class="tech-badge"><img src="assets/tech/vscode.svg" alt="VS Code" width="18" height="18" /> VS Code</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── Portfolio ──────────────────────────────────────────────── -->
-  <section id="portfolio" class="section" aria-labelledby="portfolio-title">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-tag"><span class="dot"></span> Our Work</div>
-        <h2 id="portfolio-title" class="section-title">Featured <span class="highlight">Portfolio</span></h2>
-        <p class="section-subtitle">A selection of projects we've delivered for clients across various industries.</p>
-      </div>
-
-      <div class="portfolio-filters" role="tablist" aria-label="Portfolio filters">
-        <button class="portfolio-filter active" data-filter="all" role="tab" aria-selected="true">All Projects</button>
-        <button class="portfolio-filter" data-filter="corporate" role="tab">Corporate</button>
-        <button class="portfolio-filter" data-filter="webapp" role="tab">Web App</button>
-        <button class="portfolio-filter" data-filter="mobile" role="tab">Mobile</button>
-        <button class="portfolio-filter" data-filter="ecommerce" role="tab">E-Commerce</button>
-      </div>
-
-      <div class="portfolio-grid" id="portfolio-grid">
-
-        <!-- Real portfolio item 1: Bumigas Indonesia -->
-        <article class="portfolio-card reveal reveal-delay-1" data-category="corporate">
-          <div class="portfolio-thumb">
-            <img src="assets/portfolio_bumigas.png" alt="Bumigas Indonesia - Clean Energy CNG Supplier Website (bumigas.id)" loading="lazy" />
-            <div class="portfolio-overlay">
-              <div class="portfolio-overlay-content">
-                <div class="portfolio-overlay-title">Bumigas Indonesia</div>
-                <div class="portfolio-overlay-tech">
-                  <span class="overlay-tag">HTML/CSS</span>
-                  <span class="overlay-tag">JavaScript</span>
-                  <span class="overlay-tag">PHP</span>
+        <!-- ── BENTO 01: BUMIGAS INDONESIA ── -->
+        <article class="hb-bento-row">
+          <!-- Unified Visual Showcase Card (Cover Title + Mockup Screen combined in 1 Card) -->
+          <div class="hb-bento-card hb-cover-bumigas">
+            <div class="hb-card-bg-glow"></div>
+            <div class="hb-card-info">
+              <div class="hb-card-header-flex">
+                <div class="hb-card-brand-badge hb-badge-bumigas">
+                  <img src="assets/bumigas_official_logo.png?v=20261026c" alt="Bumigas Logo" />
                 </div>
-                <div style="margin-top:8px;">
-                  <a href="https://bumigas.id/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-white" style="font-size:12px;padding:6px 14px;">
-                    View Live Site ↗
-                  </a>
+                <div class="hb-card-title-group">
+                  <span class="hb-card-tag">[ CORPORATE • ENERGY ]</span>
+                  <h3 class="hb-card-brand-title">Bumigas Indonesia</h3>
                 </div>
               </div>
             </div>
-          </div>
-          <div class="portfolio-info">
-            <div class="portfolio-category">Corporate • Energy</div>
-            <h3 class="portfolio-name">Bumigas Indonesia</h3>
-            <p class="portfolio-desc">Corporate website for a leading CNG energy provider in Indonesia with industrial-grade design and performance.</p>
-          </div>
-        </article>
-
-        <!-- Real portfolio item 2: Surya Karya Energi -->
-        <article class="portfolio-card reveal reveal-delay-2" data-category="corporate">
-          <div class="portfolio-thumb">
-            <img src="assets/portfolio_suryakarya.png" alt="PT Surya Karya Energi - Integrated EPC Power Solutions (suryakaryaenergi.com)" loading="lazy" />
-            <div class="portfolio-overlay">
-              <div class="portfolio-overlay-content">
-                <div class="portfolio-overlay-title">Surya Karya Energi</div>
-                <div class="portfolio-overlay-tech">
-                  <span class="overlay-tag">Frontend & Backend CMS</span>
-                  <span class="overlay-tag">Next.js</span>
-                  <span class="overlay-tag">Tailwind</span>
+            <div class="hb-card-preview">
+              <a href="https://bumigas.id/" target="_blank" rel="noopener noreferrer" class="hb-mockup-frame">
+                <div class="hb-mockup-browser-bar">
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-url">bumigas.id</span>
                 </div>
-                <div style="margin-top:8px;">
-                  <a href="https://suryakaryaenergi.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-white" style="font-size:12px;padding:6px 14px;">
-                    View Live Site ↗
-                  </a>
+                <div class="hb-mockup-screen">
+                  <img src="assets/portfolio_bumigas.png" alt="Bumigas Indonesia Live Portal" loading="lazy" />
                 </div>
-              </div>
-            </div>
-          </div>
-          <div class="portfolio-info">
-            <div class="portfolio-category">Corporate • EPC & Energy</div>
-            <h3 class="portfolio-name">Surya Karya Energi</h3>
-            <p class="portfolio-desc">Complete Frontend website and custom Backend CMS for an integrated PLTD, PLTMG, and PLTS industrial energy contractor.</p>
-          </div>
-        </article>
-
-        <!-- Real portfolio item 3: Diamond Clean -->
-        <article class="portfolio-card reveal reveal-delay-3" data-category="corporate ecommerce">
-          <div class="portfolio-thumb">
-            <img src="assets/portfolio_diamondclean.png" alt="Diamond Clean - Solusi Kebersihan HOREKA & Supplier Sabun 5L (diamondclean.id)" loading="lazy" />
-            <div class="portfolio-overlay">
-              <div class="portfolio-overlay-content">
-                <div class="portfolio-overlay-title">Diamond Clean</div>
-                <div class="portfolio-overlay-tech">
-                  <span class="overlay-tag">HTML5 / CSS3</span>
-                  <span class="overlay-tag">JavaScript</span>
-                  <span class="overlay-tag">B2B Catalog</span>
-                  <span class="overlay-tag">SEO Optimized</span>
+                <div class="hb-device-overlay">
+                  <span>View Live Site ↗</span>
                 </div>
-                <div style="margin-top:8px;">
-                  <a href="https://diamondclean.id/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-white" style="font-size:12px;padding:6px 14px;">
-                    View Live Site ↗
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="portfolio-info">
-            <div class="portfolio-category">Corporate • Chemical & HOREKA B2B</div>
-            <h3 class="portfolio-name">Diamond Clean</h3>
-            <p class="portfolio-desc">Official supplier website & B2B product catalogue for commercial cleaning chemicals and 5L concentrates catering to Hotel, Resto, Laundry, and Car Wash sectors.</p>
-          </div>
-        </article>
-
-        <!-- Real portfolio item 4: Booking Management System -->
-        <article class="portfolio-card reveal reveal-delay-1" data-category="webapp">
-          <div class="portfolio-thumb">
-            <img src="assets/portfolio_booking.png" alt="Booking Management System - KosMate SaaS Management" loading="lazy" />
-            <div class="portfolio-overlay">
-              <div class="portfolio-overlay-content">
-                <div class="portfolio-overlay-title">Booking Management System</div>
-                <div class="portfolio-overlay-tech">
-                  <span class="overlay-tag">Next.js</span>
-                  <span class="overlay-tag">React</span>
-                  <span class="overlay-tag">Tailwind</span>
-                  <span class="overlay-tag">SaaS</span>
-                </div>
-                <div style="margin-top:8px;">
-                  <a href="https://bookingmanagementsystem-lake.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-white" style="font-size:12px;padding:6px 14px;">
-                    View Live Demo ↗
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="portfolio-info">
-            <div class="portfolio-category">Web App • SaaS Platform</div>
-            <h3 class="portfolio-name">Booking Management System</h3>
-            <p class="portfolio-desc">Modern SaaS platform for property booking, occupancy management, cashflow tracking, and maintenance operations.</p>
-            <div style="margin-top:12px;">
-              <a href="https://bookingmanagementsystem-lake.vercel.app/" target="_blank" rel="noopener noreferrer" style="font-size:13px;font-weight:600;color:var(--primary);display:inline-flex;align-items:center;gap:4px;">
-                Visit Live Site ↗
               </a>
             </div>
           </div>
+
+          <!-- Side Editorial Block (Description + Official Brand Logo Tile) -->
+          <div class="hb-bento-side">
+            <div class="hb-bento-desc-box">
+              <span class="hb-bento-kicker">01 // CORPORATE • ENERGY</span>
+              <h3 class="hb-bento-title">Bumigas Indonesia</h3>
+              <p class="hb-bento-text">
+                Corporate website for a leading CNG energy provider in Indonesia with industrial-grade design and performance.
+              </p>
+              <div class="hb-bento-pills">
+                <span class="hb-bento-pill">HTML/CSS</span>
+                <span class="hb-bento-pill">JavaScript</span>
+                <span class="hb-bento-pill">PHP</span>
+                <span class="hb-bento-pill">Corporate Web</span>
+              </div>
+              <a href="https://bumigas.id/" target="_blank" rel="noopener noreferrer" class="hb-bento-link">
+                View Live Site ↗
+              </a>
+            </div>
+
+            <!-- Square Brand Mark Tile with OFFICIAL LOGO -->
+            <div class="hb-bento-mark hb-mark-bumigas" title="Bumigas Indonesia Official Logo">
+              <img src="assets/bumigas_official_logo.png?v=20261026c" alt="Bumigas Indonesia Official Logo" class="hb-mark-logo-img" />
+            </div>
+          </div>
         </article>
 
-        <!-- Real portfolio item 5: Nodes Studio -->
-        <article class="portfolio-card reveal reveal-delay-2" data-category="corporate">
-          <div class="portfolio-thumb">
-            <img src="assets/portfolio_nodestudio.jpg" alt="Nodes Studio – Where Vision Meets Design! (nodestudio.vercel.app)" loading="lazy" />
-            <div class="portfolio-overlay">
-              <div class="portfolio-overlay-content">
-                <div class="portfolio-overlay-title">Nodes Studio</div>
-                <div class="portfolio-overlay-tech">
-                  <span class="overlay-tag">Tailwind CSS</span>
-                  <span class="overlay-tag">Architecture</span>
-                  <span class="overlay-tag">Bricolage Grotesque</span>
+        <!-- ── BENTO 02: SURYA KARYA ENERGI (Alternating: Side Left, Card Right) ── -->
+        <article class="hb-bento-row hb-bento-reverse">
+          <!-- Unified Visual Showcase Card -->
+          <div class="hb-bento-card hb-cover-suryakarya">
+            <div class="hb-card-bg-glow"></div>
+            <div class="hb-card-info">
+              <div class="hb-card-header-flex">
+                <div class="hb-card-brand-badge hb-badge-suryakarya">
+                  <img src="assets/suryakarya_official_logo.png?v=20261026c" alt="Surya Karya Energi Logo" />
                 </div>
-                <div style="margin-top:8px;">
-                  <a href="https://nodestudio.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-white" style="font-size:12px;padding:6px 14px;">
-                    View Live Site ↗
-                  </a>
+                <div class="hb-card-title-group">
+                  <span class="hb-card-tag">[ CORPORATE • EPC &amp; ENERGY ]</span>
+                  <h3 class="hb-card-brand-title">Surya Karya Energi</h3>
+                </div>
+              </div>
+            </div>
+            <div class="hb-card-preview">
+              <a href="https://suryakaryaenergi.com/" target="_blank" rel="noopener noreferrer" class="hb-mockup-frame">
+                <div class="hb-mockup-browser-bar">
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-url">suryakaryaenergi.com</span>
+                </div>
+                <div class="hb-mockup-screen">
+                  <img src="assets/portfolio_suryakarya.png" alt="PT Surya Karya Energi Live Website" loading="lazy" />
+                </div>
+                <div class="hb-device-overlay">
+                  <span>View Live Site ↗</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Side Editorial Block -->
+          <div class="hb-bento-side">
+            <div class="hb-bento-desc-box">
+              <span class="hb-bento-kicker">02 // CORPORATE • EPC &amp; ENERGY</span>
+              <h3 class="hb-bento-title">Surya Karya Energi</h3>
+              <p class="hb-bento-text">
+                Complete Frontend website and custom Backend CMS for an integrated PLTD, PLTMG, and PLTS industrial energy contractor.
+              </p>
+              <div class="hb-bento-pills">
+                <span class="hb-bento-pill">Frontend &amp; Backend CMS</span>
+                <span class="hb-bento-pill">Next.js</span>
+                <span class="hb-bento-pill">Tailwind</span>
+              </div>
+              <a href="https://suryakaryaenergi.com/" target="_blank" rel="noopener noreferrer" class="hb-bento-link">
+                View Live Site ↗
+              </a>
+            </div>
+
+            <!-- Square Brand Mark Tile -->
+            <div class="hb-bento-mark hb-mark-suryakarya" title="Surya Karya Energi Official Logo">
+              <img src="assets/suryakarya_official_logo.png?v=20261026c" alt="Surya Karya Energi Official Logo" class="hb-mark-logo-img" />
+              <span class="hb-mark-label">SURYA KARYA ENERGI</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── BENTO 03: DIAMOND CLEAN ── -->
+        <article class="hb-bento-row">
+          <!-- Unified Visual Showcase Card -->
+          <div class="hb-bento-card hb-cover-diamondclean">
+            <div class="hb-card-bg-glow"></div>
+            <div class="hb-card-info">
+              <div class="hb-card-header-flex">
+                <div class="hb-card-brand-badge hb-badge-diamondclean">
+                  <img src="assets/diamondclean_official_logo.svg?v=20261026c" alt="Diamond Clean Logo" />
+                </div>
+                <div class="hb-card-title-group">
+                  <span class="hb-card-tag">[ CORPORATE • CHEMICAL &amp; HOREKA B2B ]</span>
+                  <h3 class="hb-card-brand-title">Diamond Clean</h3>
+                </div>
+              </div>
+            </div>
+            <div class="hb-card-preview">
+              <a href="https://diamondclean.id/" target="_blank" rel="noopener noreferrer" class="hb-mockup-frame">
+                <div class="hb-mockup-browser-bar">
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-url">diamondclean.id</span>
+                </div>
+                <div class="hb-mockup-screen">
+                  <img src="assets/portfolio_diamondclean.png" alt="Diamond Clean Live Catalog" loading="lazy" />
+                </div>
+                <div class="hb-device-overlay">
+                  <span>View Live Site ↗</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Side Editorial Block -->
+          <div class="hb-bento-side">
+            <div class="hb-bento-desc-box">
+              <span class="hb-bento-kicker">03 // CHEMICAL &amp; HOREKA B2B</span>
+              <h3 class="hb-bento-title">Diamond Clean</h3>
+              <p class="hb-bento-text">
+                Official supplier website &amp; B2B product catalogue for commercial cleaning chemicals and 5L concentrates catering to Hotel, Resto, Laundry, and Car Wash sectors.
+              </p>
+              <div class="hb-bento-pills">
+                <span class="hb-bento-pill">HTML5 / CSS3</span>
+                <span class="hb-bento-pill">JavaScript</span>
+                <span class="hb-bento-pill">B2B Catalog</span>
+                <span class="hb-bento-pill">SEO Optimized</span>
+              </div>
+              <a href="https://diamondclean.id/" target="_blank" rel="noopener noreferrer" class="hb-bento-link">
+                View Live Site ↗
+              </a>
+            </div>
+
+            <!-- Square Brand Mark Tile -->
+            <div class="hb-bento-mark hb-mark-diamondclean" title="Diamond Clean Official Logo">
+              <img src="assets/diamondclean_official_logo.svg?v=20261026c" alt="Diamond Clean Official Logo" class="hb-mark-logo-img" />
+              <span class="hb-mark-label">DIAMOND CLEAN B2B</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── BENTO 04: BOOKING MANAGEMENT SYSTEM (Alternating) ── -->
+        <article class="hb-bento-row hb-bento-reverse">
+          <!-- Unified Visual Showcase Card -->
+          <div class="hb-bento-card hb-cover-booking">
+            <div class="hb-card-bg-glow"></div>
+            <div class="hb-card-info">
+              <div class="hb-card-header-flex">
+                <div class="hb-card-brand-badge hb-badge-booking">
+                  <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="20" y="24" width="40" height="38" rx="6" stroke="#1E5FAF" stroke-width="4" fill="#1E5FAF" fill-opacity="0.2"/>
+                    <line x1="20" y1="36" x2="60" y2="36" stroke="#1E5FAF" stroke-width="3"/>
+                  </svg>
+                </div>
+                <div class="hb-card-title-group">
+                  <span class="hb-card-tag">[ WEB APP • SAAS PLATFORM ]</span>
+                  <h3 class="hb-card-brand-title">Booking Management System</h3>
+                </div>
+              </div>
+            </div>
+            <div class="hb-card-preview">
+              <a href="https://bookingmanagementsystem-lake.vercel.app/" target="_blank" rel="noopener noreferrer" class="hb-mockup-frame">
+                <div class="hb-mockup-browser-bar">
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-url">kosmate.vercel.app</span>
+                </div>
+                <div class="hb-mockup-screen">
+                  <img src="assets/portfolio_booking.png" alt="KosMate Booking Management SaaS" loading="lazy" />
+                </div>
+                <div class="hb-device-overlay">
+                  <span>View Live Demo ↗</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Side Editorial Block -->
+          <div class="hb-bento-side">
+            <div class="hb-bento-desc-box">
+              <span class="hb-bento-kicker">04 // WEB APP • SAAS PLATFORM</span>
+              <h3 class="hb-bento-title">Booking Management System</h3>
+              <p class="hb-bento-text">
+                Modern SaaS platform for property booking, occupancy management, cashflow tracking, and maintenance operations.
+              </p>
+              <div class="hb-bento-pills">
+                <span class="hb-bento-pill">Next.js</span>
+                <span class="hb-bento-pill">React</span>
+                <span class="hb-bento-pill">Tailwind</span>
+                <span class="hb-bento-pill">SaaS</span>
+              </div>
+              <a href="https://bookingmanagementsystem-lake.vercel.app/" target="_blank" rel="noopener noreferrer" class="hb-bento-link">
+                View Live Demo ↗
+              </a>
+            </div>
+
+            <!-- Square Brand Mark Tile -->
+            <div class="hb-bento-mark hb-mark-booking">
+              <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" class="hb-mark-svg">
+                <rect x="20" y="24" width="40" height="38" rx="6" stroke="#1E5FAF" stroke-width="3" fill="#1E5FAF" fill-opacity="0.15"/>
+                <line x1="20" y1="36" x2="60" y2="36" stroke="#1E5FAF" stroke-width="3"/>
+                <circle cx="32" cy="46" r="3" fill="#27B084"/>
+                <circle cx="48" cy="46" r="3" fill="#27B084"/>
+                <path d="M28 18V26" stroke="#27B084" stroke-width="3" stroke-linecap="round"/>
+                <path d="M52 18V26" stroke="#27B084" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+              <span class="hb-mark-label">KOSMATE PROPERTY TECH</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── BENTO 05: ENTERPRISE ERP SYSTEM ── -->
+        <article class="hb-bento-row">
+          <!-- Unified Visual Showcase Card (Clickable to open modal) -->
+          <div class="hb-bento-card hb-cover-erp" onclick="openErpModal(0)" style="cursor:pointer;" title="Click to view 10 ERP screens">
+            <div class="hb-card-bg-glow"></div>
+            <div class="hb-card-info">
+              <div class="hb-card-header-flex">
+                <div class="hb-card-brand-badge hb-badge-erp">
+                  <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="18" y="18" width="44" height="44" rx="8" stroke="#1E5FAF" stroke-width="4" fill="#1E5FAF" fill-opacity="0.2"/>
+                    <line x1="18" y1="34" x2="62" y2="34" stroke="#1E5FAF" stroke-width="3"/>
+                    <line x1="36" y1="34" x2="36" y2="62" stroke="#1E5FAF" stroke-width="3"/>
+                  </svg>
+                </div>
+                <div class="hb-card-title-group">
+                  <span class="hb-card-tag">[ WEB APP • ERP SYSTEM ]</span>
+                  <h3 class="hb-card-brand-title">Enterprise ERP System</h3>
+                </div>
+              </div>
+            </div>
+            <div class="hb-card-preview">
+              <div class="hb-mockup-frame">
+                <div class="hb-mockup-browser-bar">
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-url">erp.enterprise-suite.io</span>
+                </div>
+                <div class="hb-mockup-screen">
+                  <img src="assets/erp_1.png" alt="Enterprise ERP Dashboard" loading="lazy" />
+                </div>
+                <div class="hb-device-overlay">
+                  <span>View Project Details ↗</span>
                 </div>
               </div>
             </div>
           </div>
-          <div class="portfolio-info">
-            <div class="portfolio-category">Corporate • Architecture & Urban Design</div>
-            <h3 class="portfolio-name">Nodes Studio</h3>
-            <p class="portfolio-desc">Modern Scandinavian architectural practice website emphasizing daylight, natural materials, and sustainable community living spaces.</p>
-          </div>
-        </article>
 
-        <!-- Real portfolio item 6: Architera Studio -->
-        <article class="portfolio-card reveal reveal-delay-3" data-category="corporate">
-          <div class="portfolio-thumb">
-            <img src="assets/portfolio_architera.png" alt="Architera Studio – Architecture for Inspired Living (arch-two-xi.vercel.app)" loading="lazy" />
-            <div class="portfolio-overlay">
-              <div class="portfolio-overlay-content">
-                <div class="portfolio-overlay-title">Architera Studio</div>
-                <div class="portfolio-overlay-tech">
-                  <span class="overlay-tag">Tailwind CSS</span>
-                  <span class="overlay-tag">Interior & Spatial</span>
-                  <span class="overlay-tag">Editorial UI</span>
-                </div>
-                <div style="margin-top:8px;">
-                  <a href="https://arch-two-xi.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-white" style="font-size:12px;padding:6px 14px;">
-                    View Live Site ↗
-                  </a>
-                </div>
+          <!-- Side Editorial Block -->
+          <div class="hb-bento-side">
+            <div class="hb-bento-desc-box">
+              <span class="hb-bento-kicker">05 // WEB APP • ERP SYSTEM</span>
+              <h3 class="hb-bento-title">Enterprise ERP System</h3>
+              <p class="hb-bento-text">
+                Comprehensive ERP platform featuring HRIS dashboard, Warehouse WMS stock catalog, CRM funnel analytics, Procurement PO workflows, and Sales invoicing.
+              </p>
+              <div class="hb-bento-pills">
+                <span class="hb-bento-pill">React</span>
+                <span class="hb-bento-pill">Laravel</span>
+                <span class="hb-bento-pill">MySQL</span>
+                <span class="hb-bento-pill">10 Custom Modules</span>
               </div>
-            </div>
-          </div>
-          <div class="portfolio-info">
-            <div class="portfolio-category">Corporate • Architecture & Spatial Design</div>
-            <h3 class="portfolio-name">Architera Studio</h3>
-            <p class="portfolio-desc">High-end architecture and spatial design digital portfolio showcasing bespoke residences, sustainable construction, and contemporary interior projects.</p>
-          </div>
-        </article>
-
-        <!-- Real portfolio item 7: Enterprise ERP System -->
-        <article class="portfolio-card reveal reveal-delay-1" data-category="webapp">
-          <div class="portfolio-thumb" onclick="openErpModal(0)" style="cursor:pointer;">
-            <img src="assets/erp_1.png" alt="Enterprise ERP System - Operations Dashboard" loading="lazy" />
-            <div class="portfolio-overlay">
-              <div class="portfolio-overlay-content">
-                <div class="portfolio-overlay-title">Enterprise ERP System</div>
-                <div class="portfolio-overlay-tech">
-                  <span class="overlay-tag">React</span>
-                  <span class="overlay-tag">Laravel</span>
-                  <span class="overlay-tag">MySQL</span>
-                  <span class="overlay-tag">WMS</span>
-                </div>
-                <div style="margin-top:8px;">
-                  <button onclick="event.stopPropagation(); openErpModal(0);" class="btn btn-sm btn-white" style="font-size:12px;padding:6px 14px;">
-                    View Project ↗
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="portfolio-info">
-            <div class="portfolio-category">Web App • ERP System</div>
-            <h3 class="portfolio-name">Enterprise ERP System</h3>
-            <p class="portfolio-desc">Comprehensive ERP platform featuring HRIS dashboard, Warehouse WMS stock catalog, CRM funnel analytics, Procurement PO workflows, and Sales invoicing.</p>
-            <div style="margin-top:12px;">
-              <button onclick="openErpModal(0)" style="font-size:13px;font-weight:600;color:var(--primary);display:inline-flex;align-items:center;gap:6px;background:none;border:none;cursor:pointer;padding:0;">
+              <button onclick="openErpModal(0)" class="hb-bento-link" style="border:none;background:none;cursor:pointer;padding:0;text-align:left;">
                 View Project Details ↗
               </button>
             </div>
+
+            <!-- Square Brand Mark Tile (Clickable to open modal) -->
+            <div class="hb-bento-mark hb-mark-erp" onclick="openErpModal(0)" style="cursor: pointer;" title="Click to view 10 ERP screens">
+              <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" class="hb-mark-svg">
+                <rect x="18" y="18" width="44" height="44" rx="8" stroke="#1E5FAF" stroke-width="3" fill="#1E5FAF" fill-opacity="0.15"/>
+                <line x1="18" y1="34" x2="62" y2="34" stroke="#1E5FAF" stroke-width="2.5"/>
+                <line x1="36" y1="34" x2="36" y2="62" stroke="#1E5FAF" stroke-width="2.5"/>
+                <circle cx="27" cy="26" r="2.5" fill="#27B084"/>
+                <circle cx="36" cy="26" r="2.5" fill="#27B084"/>
+                <path d="M44 48H54" stroke="#27B084" stroke-width="3" stroke-linecap="round"/>
+                <path d="M44 54H50" stroke="#27B084" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+              <span class="hb-mark-label">10-MODULE ERP SUITE (CLICK TO VIEW)</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── BENTO 06: NODES STUDIO (Alternating) ── -->
+        <article class="hb-bento-row hb-bento-reverse">
+          <!-- Unified Visual Showcase Card -->
+          <div class="hb-bento-card hb-cover-nodestudio">
+            <div class="hb-card-bg-glow"></div>
+            <div class="hb-card-info">
+              <div class="hb-card-header-flex">
+                <div class="hb-card-brand-badge hb-badge-nodestudio">
+                  <img src="assets/nodestudio_official_logo.png?v=20261026c" alt="Nodes Studio Logo" />
+                </div>
+                <div class="hb-card-title-group">
+                  <span class="hb-card-tag">[ CORPORATE • ARCHITECTURE &amp; URBAN DESIGN ]</span>
+                  <h3 class="hb-card-brand-title">Nodes Studio</h3>
+                </div>
+              </div>
+            </div>
+            <div class="hb-card-preview">
+              <a href="https://nodestudio.vercel.app/" target="_blank" rel="noopener noreferrer" class="hb-mockup-frame">
+                <div class="hb-mockup-browser-bar">
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-url">nodestudio.vercel.app</span>
+                </div>
+                <div class="hb-mockup-screen">
+                  <img src="assets/portfolio_nodestudio.jpg" alt="Nodes Studio Live Portfolio" loading="lazy" />
+                </div>
+                <div class="hb-device-overlay">
+                  <span>View Live Site ↗</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Side Editorial Block -->
+          <div class="hb-bento-side">
+            <div class="hb-bento-desc-box">
+              <span class="hb-bento-kicker">06 // ARCHITECTURE &amp; URBAN DESIGN</span>
+              <h3 class="hb-bento-title">Nodes Studio</h3>
+              <p class="hb-bento-text">
+                Modern Scandinavian architectural practice website emphasizing daylight, natural materials, and sustainable community living spaces.
+              </p>
+              <div class="hb-bento-pills">
+                <span class="hb-bento-pill">Tailwind CSS</span>
+                <span class="hb-bento-pill">Architecture</span>
+                <span class="hb-bento-pill">Bricolage Grotesque</span>
+              </div>
+              <a href="https://nodestudio.vercel.app/" target="_blank" rel="noopener noreferrer" class="hb-bento-link">
+                View Live Site ↗
+              </a>
+            </div>
+
+            <!-- Square Brand Mark Tile -->
+            <div class="hb-bento-mark hb-mark-nodestudio" title="Nodes Studio Official Logo">
+              <img src="assets/nodestudio_official_logo.png?v=20261026c" alt="Nodes Studio Official Logo" class="hb-mark-logo-img" />
+              <span class="hb-mark-label">NODES DESIGN STUDIO</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── BENTO 07: ARCHITERA STUDIO ── -->
+        <article class="hb-bento-row">
+          <!-- Unified Visual Showcase Card -->
+          <div class="hb-bento-card hb-cover-architera">
+            <div class="hb-card-bg-glow"></div>
+            <div class="hb-card-info">
+              <div class="hb-card-header-flex">
+                <div class="hb-card-brand-badge hb-badge-architera">
+                  <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="22" y="16" width="36" height="48" stroke="#8B5CF6" stroke-width="4" fill="#8B5CF6" fill-opacity="0.3"/>
+                    <line x1="34" y1="16" x2="34" y2="64" stroke="#8B5CF6" stroke-width="3"/>
+                  </svg>
+                </div>
+                <div class="hb-card-title-group">
+                  <span class="hb-card-tag">[ CORPORATE • ARCHITECTURE &amp; SPATIAL DESIGN ]</span>
+                  <h3 class="hb-card-brand-title">Architera Studio</h3>
+                </div>
+              </div>
+            </div>
+            <div class="hb-card-preview">
+              <a href="https://arch-two-xi.vercel.app/" target="_blank" rel="noopener noreferrer" class="hb-mockup-frame">
+                <div class="hb-mockup-browser-bar">
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-dot"></span>
+                  <span class="hb-browser-url">arch-two-xi.vercel.app</span>
+                </div>
+                <div class="hb-mockup-screen">
+                  <img src="assets/portfolio_architera.png" alt="Architera Studio Live Site" loading="lazy" />
+                </div>
+                <div class="hb-device-overlay">
+                  <span>View Live Site ↗</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Side Editorial Block -->
+          <div class="hb-bento-side">
+            <div class="hb-bento-desc-box">
+              <span class="hb-bento-kicker">07 // ARCHITECTURE &amp; SPATIAL DESIGN</span>
+              <h3 class="hb-bento-title">Architera Studio</h3>
+              <p class="hb-bento-text">
+                High-end architecture and spatial design digital portfolio showcasing bespoke residences, sustainable construction, and contemporary interior projects.
+              </p>
+              <div class="hb-bento-pills">
+                <span class="hb-bento-pill">Tailwind CSS</span>
+                <span class="hb-bento-pill">Interior &amp; Spatial</span>
+                <span class="hb-bento-pill">Editorial UI</span>
+              </div>
+              <a href="https://arch-two-xi.vercel.app/" target="_blank" rel="noopener noreferrer" class="hb-bento-link">
+                View Live Site ↗
+              </a>
+            </div>
+
+            <!-- Square Brand Mark Tile -->
+            <div class="hb-bento-mark hb-mark-architera">
+              <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" class="hb-mark-svg">
+                <rect x="22" y="16" width="36" height="48" stroke="#8B5CF6" stroke-width="3" fill="#8B5CF6" fill-opacity="0.12"/>
+                <line x1="34" y1="16" x2="34" y2="64" stroke="#8B5CF6" stroke-width="2"/>
+                <line x1="46" y1="16" x2="46" y2="64" stroke="#8B5CF6" stroke-width="2"/>
+                <circle cx="40" cy="40" r="4" fill="#27B084"/>
+              </svg>
+              <span class="hb-mark-label">ARCHITERA BESPOKE LIVING</span>
+            </div>
           </div>
         </article>
 
       </div>
-    </div>
-  </section>
 
-  <!-- ── FAQ Section ────────────────────────────────────────────── -->
-  <section id="faq" class="section" aria-labelledby="faq-title">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-tag"><span class="dot"></span> Insights</div>
-        <h2 id="faq-title" class="section-title">Frequently Asked <span class="highlight">Questions</span></h2>
-        <p class="section-subtitle">Everything you need to know before starting your project with us.</p>
-      </div>
+    </section>
 
-      <div class="faq-grid">
-
-        <div class="faq-item reveal reveal-delay-1">
-          <button class="faq-question" aria-expanded="false">
-            <span class="faq-q-text">How much does it cost to build a website?</span>
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-answer" role="region">
-            <div class="faq-answer-inner">
-              Project costs depend on scope, complexity, and requirements. A simple company profile website starts from a few million rupiah, while complex web applications vary significantly. We provide detailed, transparent quotes after understanding your needs — contact us for a free consultation.
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item reveal reveal-delay-2">
-          <button class="faq-question" aria-expanded="false">
-            <span class="faq-q-text">How long does development take?</span>
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-answer" role="region">
-            <div class="faq-answer-inner">
-              Timeline varies by project complexity. A landing page typically takes 1-3 days, company websites 3-5 days, and complex web applications or mobile apps 2–6 months. We provide clear timelines in our project proposal.
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item reveal reveal-delay-3">
-          <button class="faq-question" aria-expanded="false">
-            <span class="faq-q-text">Do you provide hosting and domain services?</span>
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-answer" role="region">
-            <div class="faq-answer-inner">
-              Yes! We can help you set up hosting and domain registration, or work with your existing provider. We recommend reliable hosting solutions based on your traffic needs and budget, and can manage everything for you.
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item reveal reveal-delay-1">
-          <button class="faq-question" aria-expanded="false">
-            <span class="faq-q-text">What maintenance and support do you offer?</span>
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-answer" role="region">
-            <div class="faq-answer-inner">
-              We offer flexible maintenance packages including regular updates, security patches, performance monitoring, bug fixes, and feature enhancements. 24/7 emergency support is available for critical issues to ensure your system stays online.
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item reveal reveal-delay-2">
-          <button class="faq-question" aria-expanded="false">
-            <span class="faq-q-text">Can you redesign or upgrade my existing website?</span>
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-answer" role="region">
-            <div class="faq-answer-inner">
-              Absolutely! We specialize in website redesigns and technology migrations. Whether you need a modern facelift or a complete rebuild with a new tech stack, we handle it while minimizing disruption to your current operations.
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item reveal reveal-delay-3">
-          <button class="faq-question" aria-expanded="false">
-            <span class="faq-q-text">Do you work with clients outside Indonesia?</span>
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-answer" role="region">
-            <div class="faq-answer-inner">
-              Yes! We work with clients internationally. Our team communicates in Bahasa Indonesia and English, and we're experienced with remote collaboration using modern project management and communication tools.
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item reveal reveal-delay-1">
-          <button class="faq-question" aria-expanded="false">
-            <span class="faq-q-text">What technologies do you specialize in?</span>
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-answer" role="region">
-            <div class="faq-answer-inner">
-              Our core stack includes React, Next.js, Vue.js for frontend; Node.js, Laravel, Python for backend; MySQL, PostgreSQL, MongoDB for databases; and AWS, Google Cloud for infrastructure. We select the best technology based on your specific project requirements.
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item reveal reveal-delay-2">
-          <button class="faq-question" aria-expanded="false">
-            <span class="faq-q-text">How do I get started with a project?</span>
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-answer" role="region">
-            <div class="faq-answer-inner">
-              Simply reach out via WhatsApp, email, or the contact form. We'll schedule a free consultation call to understand your requirements, then provide a detailed proposal with timeline and cost breakdown — no obligation.
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ── Contact CTA ────────────────────────────────────────────── -->
-  <section id="contact" class="section" aria-labelledby="contact-title">
-    <div class="container">
-      <div class="contact-inner">
-        <div class="contact-shape contact-shape-1" aria-hidden="true"></div>
-        <div class="contact-shape contact-shape-2" aria-hidden="true"></div>
-
-        <p class="section-tag" style="display:inline-flex;background:rgba(255,255,255,.15);color:white;margin-bottom:24px;">
-          <span style="width:6px;height:6px;background:#27B084;border-radius:50%;display:inline-block;margin-right:8px;animation:blink 2s ease-in-out infinite;"></span>
-          Ready to Start?
+    <!-- ── 6. The Process Section (Heartbeat Exact Pattern + Live Copy) ── -->
+    <section class="hb-section hb-process-section">
+      <div class="hb-section-header">
+        <div class="section-kicker">[ 05 // HOW WE WORK ]</div>
+        <h2 class="hb-section-h2">Our Development Process</h2>
+        <p class="hb-section-lead">
+          A proven, systematic approach that ensures quality delivery from day one.
         </p>
+      </div>
 
-        <h2 id="contact-title" class="contact-title">
-          Let's Build Something<br>Amazing Together.
+      <div class="hb-process-grid">
+        <div class="hb-process-col">
+          <span class="hb-step-index">01 / DISCOVERY</span>
+          <h3 class="hb-step-title">Discovery</h3>
+          <p class="hb-step-body">
+            We dive deep into your business goals, target audience, competitors, and requirements. This phase sets the foundation for everything that follows.
+          </p>
+        </div>
+        <div class="hb-process-col">
+          <span class="hb-step-index">02 / PLANNING</span>
+          <h3 class="hb-step-title">Planning &amp; UI/UX Design</h3>
+          <p class="hb-step-body">
+            Detailed project roadmap, technology selection, and architecture planning. Wireframes, prototypes, and high-fidelity designs crafted with your brand identity.
+          </p>
+        </div>
+        <div class="hb-process-col">
+          <span class="hb-step-index">03 / DEVELOPMENT</span>
+          <h3 class="hb-step-title">Development &amp; Testing</h3>
+          <p class="hb-step-body">
+            Clean, scalable code built with modern frameworks. Comprehensive QA testing including functionality, performance, security, and cross-browser compatibility.
+          </p>
+        </div>
+        <div class="hb-process-col">
+          <span class="hb-step-index">04 / DEPLOYMENT</span>
+          <h3 class="hb-step-title">Deployment &amp; Maintenance</h3>
+          <p class="hb-step-body">
+            Smooth, zero-downtime deployment to production with full monitoring setup, 100% IP ownership handover, and ongoing technical support.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 7. Engineering Capabilities (Modern Tech Stack) ── -->
+    <section class="hb-section hb-tech-section">
+      <div class="hb-section-header">
+        <div class="section-kicker">[ 06 // MODERN TECH STACK ]</div>
+        <h2 class="hb-section-h2">Modern Technology Stack</h2>
+        <p class="hb-section-lead">
+          We work with industry-leading technologies to build future-proof solutions.
+        </p>
+      </div>
+
+      <div class="hb-tech-spec-grid">
+        <div class="hb-tech-row">
+          <div class="hb-tech-category">FRONTEND ARCHITECTURE</div>
+          <div class="hb-tech-list">
+            <span><img src="assets/tech/nextjs.svg" alt="Next.js" class="hb-tech-icon-dark-invert" /> Next.js</span>
+            <span><img src="assets/tech/react.svg" alt="React.js" /> React.js</span>
+            <span><img src="assets/tech/vue.svg" alt="Vue.js" /> Vue.js</span>
+            <span><img src="assets/tech/tailwind.svg" alt="Tailwind CSS" /> Tailwind CSS</span>
+            <span><img src="assets/tech/html5.svg" alt="HTML5 &amp; CSS3" /> HTML5 &amp; CSS3</span>
+            <span><img src="assets/tech/typescript.svg" alt="TypeScript" /> TypeScript</span>
+          </div>
+        </div>
+
+        <div class="hb-tech-row">
+          <div class="hb-tech-category">BACKEND &amp; APIS</div>
+          <div class="hb-tech-list">
+            <span><img src="assets/tech/laravel.svg" alt="Laravel" /> Laravel</span>
+            <span><img src="assets/tech/nodejs.svg" alt="Node.js" /> Node.js</span>
+            <span><img src="assets/tech/php.svg" alt="PHP" /> PHP</span>
+            <span><img src="assets/tech/python.svg" alt="Python" /> Python</span>
+            <span><img src="assets/tech/java.svg" alt="Java" /> Java</span>
+            <span><img src="assets/tech/rest.svg" alt="RESTful APIs" /> RESTful APIs</span>
+          </div>
+        </div>
+
+        <div class="hb-tech-row">
+          <div class="hb-tech-category">DATA &amp; CLOUD</div>
+          <div class="hb-tech-list">
+            <span><img src="assets/tech/postgresql.svg" alt="PostgreSQL" /> PostgreSQL</span>
+            <span><img src="assets/tech/mysql.svg" alt="MySQL" /> MySQL</span>
+            <span><img src="assets/tech/mongodb.svg" alt="MongoDB" /> MongoDB</span>
+            <span><img src="assets/tech/aws.svg" alt="AWS" /> AWS</span>
+            <span><img src="assets/tech/gcp.svg" alt="GCP" /> GCP</span>
+            <span><img src="assets/tech/docker.svg" alt="Docker" /> Docker</span>
+            <span><img src="assets/tech/cloudflare.svg" alt="Cloudflare" /> Cloudflare</span>
+            <span><img src="assets/tech/github.svg" alt="GitHub CI/CD" class="hb-tech-icon-dark-invert" /> GitHub CI/CD</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 8. FAQ Section (All 8 Q&As from Live Site) ───────────── -->
+    <section class="hb-section hb-faq-section">
+      <div class="hb-section-header">
+        <div class="section-kicker">[ 07 // FAQ ]</div>
+        <h2 class="hb-section-h2">Frequently Asked Questions</h2>
+        <p class="hb-section-lead">
+          Everything you need to know before starting your project with us.
+        </p>
+      </div>
+
+      <div class="hb-faq-list">
+        
+        <div class="hb-faq-item">
+          <button class="hb-faq-trigger" aria-expanded="false">
+            <span class="hb-faq-title">How much does it cost to build a website?</span>
+            <span class="hb-faq-icon">+</span>
+          </button>
+          <div class="hb-faq-content">
+            <p>
+              Every project is unique. Our pricing depends on your requirements, complexity, features, and timeline. Contact us for a free consultation and customized quote tailored to your budget.
+            </p>
+          </div>
+        </div>
+
+        <div class="hb-faq-item">
+          <button class="hb-faq-trigger" aria-expanded="false">
+            <span class="hb-faq-title">How long does development take?</span>
+            <span class="hb-faq-icon">+</span>
+          </button>
+          <div class="hb-faq-content">
+            <p>
+              A typical company profile website takes 2-4 weeks. More complex web applications, e-commerce platforms, or mobile apps usually take 1-3 months. We provide detailed timelines during our planning phase.
+            </p>
+          </div>
+        </div>
+
+        <div class="hb-faq-item">
+          <button class="hb-faq-trigger" aria-expanded="false">
+            <span class="hb-faq-title">Do you provide hosting and domain services?</span>
+            <span class="hb-faq-icon">+</span>
+          </button>
+          <div class="hb-faq-content">
+            <p>
+              Yes! We offer complete setup and management for domain registration, cloud hosting (AWS, GCP, Vercel), SSL certificates, and professional email configuration.
+            </p>
+          </div>
+        </div>
+
+        <div class="hb-faq-item">
+          <button class="hb-faq-trigger" aria-expanded="false">
+            <span class="hb-faq-title">What maintenance and support do you offer?</span>
+            <span class="hb-faq-icon">+</span>
+          </button>
+          <div class="hb-faq-content">
+            <p>
+              We provide ongoing maintenance packages including bug fixes, security updates, performance monitoring, content updates, and technical support to ensure your system runs smoothly.
+            </p>
+          </div>
+        </div>
+
+        <div class="hb-faq-item">
+          <button class="hb-faq-trigger" aria-expanded="false">
+            <span class="hb-faq-title">Can you redesign or upgrade my existing website?</span>
+            <span class="hb-faq-icon">+</span>
+          </button>
+          <div class="hb-faq-content">
+            <p>
+              Absolutely. We can modernize your existing website or application with a fresh UI/UX design, improved performance, mobile responsiveness, and modern technology stack.
+            </p>
+          </div>
+        </div>
+
+        <div class="hb-faq-item">
+          <button class="hb-faq-trigger" aria-expanded="false">
+            <span class="hb-faq-title">Do you work with clients outside Indonesia?</span>
+            <span class="hb-faq-icon">+</span>
+          </button>
+          <div class="hb-faq-content">
+            <p>
+              Yes, we work remotely with clients worldwide. We communicate effectively through WhatsApp, Google Meet, Zoom, Slack, and email across different time zones.
+            </p>
+          </div>
+        </div>
+
+        <div class="hb-faq-item">
+          <button class="hb-faq-trigger" aria-expanded="false">
+            <span class="hb-faq-title">What technologies do you specialize in?</span>
+            <span class="hb-faq-icon">+</span>
+          </button>
+          <div class="hb-faq-content">
+            <p>
+              We specialize in modern web &amp; mobile technologies: React, Next.js, Node.js, Python, Flutter, PHP/Laravel, PostgreSQL, MongoDB, AWS, and modern CSS frameworks like Tailwind CSS.
+            </p>
+          </div>
+        </div>
+
+        <div class="hb-faq-item">
+          <button class="hb-faq-trigger" aria-expanded="false">
+            <span class="hb-faq-title">How do I get started with a project?</span>
+            <span class="hb-faq-icon">+</span>
+          </button>
+          <div class="hb-faq-content">
+            <p>
+              Simply contact us via WhatsApp or email. We'll schedule a discovery call to discuss your goals, requirements, and provide a tailored proposal with timeline and pricing.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── 9. Ready to Start? (Heartbeat Exact Pattern + Live Copy) ── -->
+    <section id="contact" class="hb-section hb-cta-section">
+      <div class="hb-cta-box">
+        <div class="section-kicker">[ READY TO START? ]</div>
+        <h2 class="hb-cta-h2">
+          Let's Build Something Amazing Together.
         </h2>
-        <p class="contact-subtitle">
+        <p class="hb-cta-lead">
           Whether you need a website, mobile app, or complete digital transformation — we're ready to make it happen.
         </p>
-
-        <div class="contact-actions">
-          <a href="https://wa.me/6208112603399" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-lg" id="cta-whatsapp">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.025.507 3.934 1.399 5.612L0 24l6.561-1.379A11.956 11.956 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.003-1.374l-.36-.213-3.732.784.795-3.642-.233-.373A9.818 9.818 0 1 1 12 21.818z"/></svg>
-            WhatsApp Us
+        <div class="hb-cta-actions">
+          <a href="https://wa.me/6208112603399?text=Halo%20BenchCode%20Dev,%20saya%20ingin%20konsultasi%20mengenai%20proyek%20software/web." target="_blank" rel="noopener noreferrer" class="hb-talk-large-btn">
+            WHATSAPP US (+62 811-2603-399) ↗
           </a>
-          <a href="mailto:benchcodedev@gmail.com" class="btn btn-outline-white btn-lg" id="cta-email">
-            📧 Send Email
-          </a>
-          <a href="#portfolio" class="btn btn-outline-white btn-lg">
-            View Portfolio
+          <a href="mailto:benchcodedev@gmail.com" class="hb-talk-email-btn">
+            SEND EMAIL (benchcodedev@gmail.com) ↗
           </a>
         </div>
+      </div>
+    </section>
 
-        <div style="margin-top:40px;display:flex;align-items:center;justify-content:center;gap:32px;flex-wrap:wrap;position:relative;z-index:1;">
-          <div style="display:flex;align-items:center;gap:8px;color:rgba(255,255,255,.7);font-size:14px;">
-            <span style="font-size:18px;">✅</span> Free Consultation
-          </div>
-          <div style="display:flex;align-items:center;gap:8px;color:rgba(255,255,255,.7);font-size:14px;">
-            <span style="font-size:18px;">✅</span> No Commitment
-          </div>
-          <div style="display:flex;align-items:center;gap:8px;color:rgba(255,255,255,.7);font-size:14px;">
-            <span style="font-size:18px;">✅</span> Fast Response
-          </div>
-          <div style="display:flex;align-items:center;gap:8px;color:rgba(255,255,255,.7);font-size:14px;">
-            <span style="font-size:18px;">✅</span> 24/7 Support
-          </div>
+  </main>
+
+  <!-- ── 10. Footer (Heartbeat Exact Style + Live Copy) ────────── -->
+  <footer class="hb-footer">
+    <div class="hb-footer-inner">
+      <div class="hb-footer-col hb-col-brand">
+        <div class="hb-footer-logo">
+          <svg class="hb-logo-svg" viewBox="0 0 60 70" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:20px;height:24px;">
+            <path d="M18 4H8a4 4 0 0 0-4 4v54a4 4 0 0 0 4 4h10" stroke="#1E5FAF" stroke-width="7" stroke-linecap="round"/>
+            <path d="M42 4h10a4 4 0 0 1 4 4v54a4 4 0 0 1-4 4H42" stroke="#1E5FAF" stroke-width="7" stroke-linecap="round"/>
+            <line x1="16" y1="26" x2="34" y2="26" stroke="#27B084" stroke-width="6" stroke-linecap="round"/>
+            <line x1="16" y1="38" x2="28" y2="38" stroke="#27B084" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+          benchcode<span class="brand-ext">.dev</span>
         </div>
+        <p class="hb-footer-text">
+          Your trusted IT partner for digital transformation. We build modern websites, mobile apps, and scalable software solutions that drive business growth.
+        </p>
+      </div>
+      <div class="hb-footer-col">
+        <div class="hb-footer-title">QUICK LINKS</div>
+        <a href="#hero">Home</a>
+        <a href="#services">Services</a>
+        <a href="#proof">Portfolio</a>
+        <a href="#contact">Contact</a>
+        <a href="https://wa.me/6208112603399" target="_blank" rel="noopener noreferrer">WhatsApp Direct</a>
+      </div>
+      <div class="hb-footer-col">
+        <div class="hb-footer-title">CONTACT US</div>
+        <a href="mailto:benchcodedev@gmail.com">benchcodedev@gmail.com</a>
+        <a href="https://wa.me/6208112603399" target="_blank" rel="noopener noreferrer">+62 811-2603-399</a>
+        <span style="font-size:12px;color:var(--hb-text-muted);margin-top:4px;">24/7 Support Available</span>
+        <span style="font-size:12px;color:var(--hb-text-muted);">Available Remotely — Indonesia &amp; Worldwide</span>
       </div>
     </div>
-  </section>
-
-  <!-- ── Footer ─────────────────────────────────────────────────── -->
-  <footer id="footer" aria-label="Site footer">
-    <div class="container">
-      <div class="footer-grid">
-
-        <!-- Brand col -->
-        <div class="footer-brand">
-          <div class="footer-logo">
-            <svg width="36" height="42" viewBox="0 0 60 70" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M18 4H8a4 4 0 0 0-4 4v54a4 4 0 0 0 4 4h10" stroke="#3A7FD4" stroke-width="6" stroke-linecap="round"/>
-              <path d="M42 4h10a4 4 0 0 1 4 4v54a4 4 0 0 1-4 4H42" stroke="#3A7FD4" stroke-width="6" stroke-linecap="round"/>
-              <line x1="16" y1="26" x2="34" y2="26" stroke="#27B084" stroke-width="5" stroke-linecap="round"/>
-              <line x1="16" y1="38" x2="28" y2="38" stroke="#27B084" stroke-width="5" stroke-linecap="round"/>
-            </svg>
-            <div class="footer-logo-text">BenchCode<span class="dev-tag">DEV</span></div>
-          </div>
-          <p class="footer-desc">
-            Your trusted IT partner for digital transformation. We build modern websites, mobile apps, and scalable software solutions that drive business growth.
-          </p>
-          <div class="footer-social">
-            <a href="https://wa.me/6208112603399" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.025.507 3.934 1.399 5.612L0 24l6.561-1.379A11.956 11.956 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.003-1.374l-.36-.213-3.732.784.795-3.642-.233-.373A9.818 9.818 0 1 1 12 21.818z"/></svg>
-            </a>
-            <a href="mailto:benchcodedev@gmail.com" class="social-btn" aria-label="Email">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            </a>
-            <a href="#" class="social-btn" aria-label="LinkedIn">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-            </a>
-            <a href="#" class="social-btn" aria-label="GitHub">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            </a>
-          </div>
-        </div>
-
-        <!-- Quick Links -->
-        <div>
-          <h3 class="footer-col-title">Quick Links</h3>
-          <ul class="footer-links">
-            <li><a href="#hero" class="footer-link">Home</a></li>
-            <li><a href="#about" class="footer-link">About Us</a></li>
-            <li><a href="#services" class="footer-link">Services</a></li>
-            <li><a href="#portfolio" class="footer-link">Portfolio</a></li>
-            <li><a href="#process" class="footer-link">Our Process</a></li>
-            <li><a href="#faq" class="footer-link">FAQ</a></li>
-          </ul>
-        </div>
-
-        <!-- Services -->
-        <div>
-          <h3 class="footer-col-title">Services</h3>
-          <ul class="footer-links">
-            <li><a href="#services" class="footer-link">Website Development</a></li>
-            <li><a href="#services" class="footer-link">Mobile Apps</a></li>
-            <li><a href="#services" class="footer-link">UI/UX Design</a></li>
-            <li><a href="#services" class="footer-link">IT Consulting</a></li>
-            <li><a href="#services" class="footer-link">Cloud Integration</a></li>
-            <li><a href="#services" class="footer-link">Automation</a></li>
-          </ul>
-        </div>
-
-        <!-- Contact -->
-        <div>
-          <h3 class="footer-col-title">Contact Us</h3>
-          <div class="footer-contact">
-            <div class="footer-contact-item">
-              <span class="icon">📧</span>
-              <div><a href="mailto:benchcodedev@gmail.com">benchcodedev@gmail.com</a></div>
-            </div>
-            <div class="footer-contact-item">
-              <span class="icon">📱</span>
-              <div><a href="https://wa.me/6208112603399" target="_blank" rel="noopener noreferrer">+62 811-2603-399</a></div>
-            </div>
-            <div class="footer-contact-item">
-              <span class="icon">🕐</span>
-              <div>24/7 Support Available</div>
-            </div>
-            <div class="footer-contact-item">
-              <span class="icon">🌐</span>
-              <div>Available Remotely — Indonesia & Worldwide</div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <div class="footer-bottom">
-        <p class="footer-copy">
-          © 2024 <span>BenchCode Dev</span>. All rights reserved. Built with ❤️ for digital excellence.
-        </p>
-        <p class="footer-copy">
-          IT Consultant & Software Development
-        </p>
-      </div>
+    <div class="hb-footer-bottom">
+      <span>&copy; <span id="year">2026</span> BENCHCODE DEV. ALL RIGHTS RESERVED.</span>
+      <span>BUILT WITH ❤️ FOR DIGITAL EXCELLENCE. IT CONSULTANT &amp; SOFTWARE DEVELOPMENT</span>
     </div>
   </footer>
 
-  <!-- ── WhatsApp Float Button ─────────────────────────────────── -->
-  <a href="https://wa.me/6208112603399" target="_blank" rel="noopener noreferrer" id="whatsapp-float" aria-label="Chat with us on WhatsApp">
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
-      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
-      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.025.507 3.934 1.399 5.612L0 24l6.561-1.379A11.956 11.956 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.003-1.374l-.36-.213-3.732.784.795-3.642-.233-.373A9.818 9.818 0 1 1 12 21.818z"/>
-    </svg>
-  </a>
-
-  <!-- ── ERP System Screenshots Lightbox Modal ─────────────────── -->
-  <div id="erp-modal" class="erp-modal" role="dialog" aria-modal="true" aria-label="ERP System Screenshots Gallery">
+  <!-- ── ERP Lightbox Modal Gallery (10 Clean Screens) ────────────── -->
+  <div id="erp-modal" class="erp-modal" role="dialog" aria-modal="true" aria-label="Enterprise ERP Screenshots Gallery">
     <div class="erp-modal-container">
       <div class="erp-modal-header">
         <div class="erp-modal-title">
-          <span>📊</span> Enterprise ERP System — Module Screenshots
+          <span class="modal-badge">ENTERPRISE ERP SYSTEM</span>
+          <span class="modal-headline">Production Module Screenshots</span>
         </div>
         <button class="erp-modal-close" onclick="closeErpModal()" aria-label="Close modal">✕</button>
       </div>
@@ -1147,8 +1043,8 @@
 
       <div class="erp-modal-footer">
         <div class="erp-caption-row">
-          <span id="erp-caption-text" class="erp-caption-text">Dashboard Overview & Performance Metrics</span>
-          <span id="erp-counter" class="erp-counter">Screen 1 of 5</span>
+          <span id="erp-caption-text" class="erp-caption-text">1. Dashboard Overview &amp; HR Performance Metrics</span>
+          <span id="erp-counter" class="erp-counter">Screen 1 of 10</span>
         </div>
         <div class="erp-thumbs-strip" id="erp-thumbs-strip">
           <div class="erp-thumb-item active" onclick="setErpSlide(0)"><img src="assets/erp_1.png" alt="Screen 1" /></div>
@@ -1159,13 +1055,14 @@
           <div class="erp-thumb-item" onclick="setErpSlide(5)"><img src="assets/erp_6.png" alt="Screen 6" /></div>
           <div class="erp-thumb-item" onclick="setErpSlide(6)"><img src="assets/erp_7.png" alt="Screen 7" /></div>
           <div class="erp-thumb-item" onclick="setErpSlide(7)"><img src="assets/erp_8.png" alt="Screen 8" /></div>
-          <div class="erp-thumb-item" onclick="setErpSlide(8)"><img src="assets/erp_9.png" alt="Screen 9" /></div>
-          <div class="erp-thumb-item" onclick="setErpSlide(9)"><img src="assets/erp_10.png" alt="Screen 10" /></div>
+          <div class="hb-thumb-item erp-thumb-item" onclick="setErpSlide(8)"><img src="assets/erp_9.png" alt="Screen 9" /></div>
+          <div class="hb-thumb-item erp-thumb-item" onclick="setErpSlide(9)"><img src="assets/erp_10.png" alt="Screen 10" /></div>
         </div>
       </div>
     </div>
   </div>
 
+  <!-- JavaScript -->
   <script src="script.js"></script>
 </body>
 </html>

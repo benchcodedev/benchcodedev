@@ -1,6 +1,16 @@
 node_modules/
 .DS_Store
 *.log
-
 .vercel
 .env*
+.playwright-mcp/
+cloudflared.exe
+*.py
+*.txt
+*.html
+!index.html
+*.png
+!assets/**/*.png
+!assets/**/*.svg
+!assets/**/*.jpg
+!assets/**/*.webp
